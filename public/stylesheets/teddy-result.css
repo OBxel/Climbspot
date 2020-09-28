@@ -55,7 +55,8 @@
 
 #comment-layout {
         /* border: 1px solid green; */
-        width:100vw;
+        width: 70vw;
+        margin: 40px auto;
         display: flex;
         flex-wrap: wrap;
         justify-content: space-around;
@@ -66,11 +67,11 @@
 
 #comment-section {
         /* border: 1px solid green; */
-        width: 750px;
+        /* width: 750px; */
         display: flex;
         flex-direction: column;
         align-items: center;
-        margin: 40px;
+        /* margin: 40px; */
 }
 
 #comment-info {
@@ -98,7 +99,7 @@
 #one-comment {
         
         width: 700px;
-        margin: 10px;
+        margin: 10px 0;
         /* padding: 6px; */
 }
 
@@ -126,7 +127,7 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        margin: 40px;
+        /* margin: 40px; */
         
 }
 
@@ -182,7 +183,9 @@
 
         #comment-layout {
                         background-color: white;
+                        width: 100vw;
                         box-shadow: none;
+                        padding: 20px 0 20px 0;
         }
 
         #comment-section {

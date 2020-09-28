@@ -133,6 +133,7 @@
   }
 
   .mobile-icon {
+    /* border: 1px solid red; */
     display:none;
     opacity: 0;
   }
@@ -152,10 +153,11 @@
     }
   
     .nav-bar-in {
-      display: flex;
+      /* display: flex;
       align-items: initial;
       display: inline-block;
-      margin-top: 35px;
+      margin-top: 35px; */
+      display: none;
     }
   
     #nav-list {
@@ -239,11 +241,18 @@
     }
 
     .mobile-icon {
+      border: 1px solid red;
+      background-color: green;
       opacity: 100;
       display: block;
       height: 115px;
       padding: 15px;
       text-align: right;
+    }
+
+    .mobile-icon > img {
+      border: 1px solid blue;
+      width: 100px;
     }
 
     .mobile-menu-item {

@@ -108,7 +108,7 @@ const spots = [
     category: ""
   },
   {
-    ref: 37,
+    ref: "37",
     name: "Dao Cheng",
     address: "sichuan",
     latitude: 29.3231,

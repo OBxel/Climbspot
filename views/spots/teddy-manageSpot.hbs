@@ -1,0 +1,16 @@
+
+    <div id="manageSpotPage" class="page-bkgrnd-white" style="background-image: url('{{randomSpot.image}}')">
+        {{#each spots}}
+        <div id="oneEditSpot" class="brd-rds-medium white-grdnt element-shdw">
+            <div id="editSpotImage" style='background-image: url({{this.image}})' class="brd-rds-small element-shdw-small">
+                <span class="font-small txt-white txt-shdw">Name : {{this.name}}</span>
+                <span class="font-micro txt-white txt-shdw">Ref : {{this.ref}}</span>
+            </div>
+            <div>
+                <a href="/spots/edit/{{this._id}}" class="font-small txt-green">Edit</a> |
+                <a href="/spots/delete/{{this._id}}" class="font-small txt-green">Delete</a>
+            </div>
+        </div>
+        {{/each}}
+
+    </div>

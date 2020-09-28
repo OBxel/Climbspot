@@ -87,6 +87,9 @@ app.use("/", require("./routes/userEdit"));
 
 app.use('/', require('./routes/teddy-result'));
 app.use('/', require('./routes/teddy-blog'));
+app.use('/', require('./routes/teddy-about'));
+app.use('/', require('./routes/teddy-index'));
+app.use("/", require("./routes/teddy-spots"));
 
 app.locals.site_url = process.env.SITE_URL;
 // catch 404 and forward to error handler
