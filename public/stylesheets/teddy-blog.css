@@ -15,7 +15,7 @@
 }
 
 #blog-post {
-        border: 1px solid rgb(206, 206, 206);
+        /* border: 1px solid rgb(206, 206, 206); */
         width: 60vw;
         height: 300px;
         text-align: left;

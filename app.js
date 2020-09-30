@@ -19,7 +19,7 @@ hbs.registerPartials(__dirname + "/views/partials");
 app.use(express.static(path.join(__dirname, "public")));
 app.use(
   express.urlencoded({
-    extended: false
+    extended: false,
   })
 );
 app.use(express.json());
@@ -29,11 +29,11 @@ app.use(cookieParser());
 app.use(
   session({
     store: new MongoStore({
-      mongooseConnection: mongoose.connection
+      mongooseConnection: mongoose.connection,
     }),
     secret: process.env.SESSION_SECRET,
     saveUninitialized: true,
-    resave: true
+    resave: true,
   })
 );
 
@@ -64,10 +64,10 @@ mongoose
     useNewUrlParser: true,
     useCreateIndex: true,
     useUnifiedTopology: true,
-    useFindAndModify: false
+    useFindAndModify: false,
   })
-  .then(self => {})
-  .catch(err => {
+  .then((self) => {})
+  .catch((err) => {
     console.log(err);
   });
 
@@ -85,23 +85,25 @@ app.use("/", require("./routes/blog"));
 app.use("/", require("./routes/userEdit"));
 // Ligne ci-dessous rajouté par Hakim
 
-app.use('/', require('./routes/teddy-result'));
-app.use('/', require('./routes/teddy-blog'));
-app.use('/', require('./routes/teddy-about'));
-app.use('/', require('./routes/teddy-index'));
+app.use("/auth", require("./routes/teddy-auth"));
+app.use("/", require("./routes/teddy-result"));
+app.use("/", require("./routes/teddy-blog"));
+app.use("/", require("./routes/teddy-about"));
+app.use("/", require("./routes/teddy-index"));
 app.use("/", require("./routes/teddy-spots"));
+app.use("/", require("./routes/teddy-userEdit"));
 
 app.locals.site_url = process.env.SITE_URL;
 // catch 404 and forward to error handler
-app.use(function(req, res, next) {
+app.use(function (req, res, next) {
   next(createError(404));
 });
-app.use(function(req, res, next) {
+app.use(function (req, res, next) {
   next(createError(404));
 });
 
 // error handler
-app.use(function(err, req, res, next) {
+app.use(function (err, req, res, next) {
   // set locals, only providing error in development
   res.locals.message = err.message;
   res.locals.error = req.app.get("env") === "development" ? err : {};

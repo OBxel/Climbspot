@@ -1,0 +1,29 @@
+<div id="signin-up-page" class="page-bkgrnd-white" style="background-image: url('{{randomSpot.image}}')"> 
+    
+    <section>
+
+        {{#if error}}
+        <p>{{error}}</p>
+        {{/if}}
+    
+        <form id="sign-form" class="white-grdnt element-shdw brd-rds-medium" action="/auth/teddy-signin" method="POST">
+            <span class="font-big txt-green">Sign in</span>
+           
+                <label for="email">Email</label>
+                <input type="text" class="frm-input" name="email" placeholder="Your email" required="true">
+
+            
+                <label for="password">Password</label>
+                <input type="password" class="frm-input" name="password" placeholder="*********" required="true">
+            
+            
+                <a href="/auth/teddy-signup">Don't have a account yet ? Sign up !</a>
+            
+
+            {{#if errorMessage}}
+            <div>{{errorMessage}}</div>
+            {{/if}}
+            <button class="post-btn">Submit</button>
+        </form>
+    </section>
+</div>
