@@ -4,8 +4,19 @@ const router = new express.Router();
 const bcrypt = require("bcrypt");
 const User = require("../models/User");
 
+const Spot = require('../models/Spot');
+
 router.get("/signin", (req, res) => {
-  res.render("auth/signin");
+    Spot.find()
+    .then((dbResult) => {
+        var n = dbResult.length;
+        var randomSpot = dbResult[Math.floor(Math.random() * n)];
+        console.log(randomSpot)
+        res.render("auth/signin", {
+            randomSpot,
+        });
+    })
+    .catch(err => console.log(err))
 });
 
 router.post("/signin", (req, res) => {
@@ -24,7 +35,7 @@ router.post("/signin", (req, res) => {
         res.redirect("/");
       } else {
         console.log("Error, invalid credentials!");
-        res.redirect("auth/signin");
+        res.redirect("index");
       }
     })
     .catch((dbErr) => {
@@ -33,7 +44,16 @@ router.post("/signin", (req, res) => {
 });
 
 router.get("/signup", (req, res) => {
-  res.render("auth/signup");
+    Spot.find()
+    .then((dbResult) => {
+        var n = dbResult.length;
+        var randomSpot = dbResult[Math.floor(Math.random() * n)];
+        console.log(randomSpot)
+        res.render("auth/signup", {
+            randomSpot,
+        });
+    })
+    .catch(err => console.log(err))
 });
 
 router.post("/signup", (req, res) => {
@@ -42,14 +62,20 @@ router.post("/signup", (req, res) => {
   User.findOne({ username })
     .then((found) => {
       if (found) {
-        return res.status(400).json({ message: "Username already taken" });
+        console.log("Username already taken");
+        res.render("auth/signup",{
+          errorMessage : "Username already taken",
+        })
       }
       console.log("username valid");
 
       User.findOne({ email })
         .then((found) => {
           if (found) {
-            return res.status(400).json({ message: "email already taken" });
+            console.log("Email already taken");
+            res.render("auth/signup",{
+              errorMessage: "Email already taken",
+            })
           }
           console.log("email valid");
 
@@ -64,8 +90,10 @@ router.post("/signup", (req, res) => {
           };
 
           User.create(newUser)
-            .then(() => {
+            .then((newUser) => {
+              req.session.currentUser = newUser;
               console.log("account correctly created");
+              console.log(`${req.session.currentUser.username} is connected`);
               res.redirect("/");
             })
             .catch((err) => {
