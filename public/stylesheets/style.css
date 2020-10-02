@@ -127,6 +127,7 @@ a:active {
 }
 
 .selection-grid {
+  border: 1px solid red;
   margin-top: 35px;
   height: 200px;
   width: 70%;
