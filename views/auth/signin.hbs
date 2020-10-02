@@ -1,23 +1,29 @@
-<div class="sign-background1">
-    <section class="formCard">
-
+<div id="signin-up-page" class="page-bkgrnd-white" style="background-image: url('{{randomSpot.image}}')"> 
+    
+    <section>
 
         {{#if error}}
         <p>{{error}}</p>
         {{/if}}
-        <form autocomplete="off" class="sign-in-form1" method="POST" action="/auth/signin">
-            <h2 class="sign-title">Sign in</h2>
-            <div>
-                <input class="form-input1" id="username" type="username" name="username"
-                    placeholder="Enter your username" required="true" value="toto">
-            </div>
+    
+        <form id="sign-form" class="white-grdnt element-shdw brd-rds-medium" action="/auth/signin" method="POST">
+            <span class="font-big txt-green">Sign in</span>
+           
+                <label for="email">Email</label>
+                <input type="text" class="frm-input" name="email" placeholder="Your email" required="true">
 
-            <div>
-                <input class="form-input2" id="password" type="password" name="password" placeholder="********"
-                    required="true" value="1234">
-            </div>
-            <a class="sign-link" href="/auth/signup">Don't have an account yet ? Sign up !</a>
-            <button class="sign-btn">Submit</button>
+            
+                <label for="password">Password</label>
+                <input type="password" class="frm-input" name="password" placeholder="*********" required="true">
+            
+            
+                <a href="/auth/signup">Don't have a account yet ? Sign up !</a>
+            
+
+            {{#if errorMessage}}
+            <div>{{errorMessage}}</div>
+            {{/if}}
+            <button class="post-btn">Submit</button>
         </form>
     </section>
 </div>

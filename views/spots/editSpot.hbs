@@ -1,50 +1,56 @@
-<div class="edit-spot">
-    <div class="white-frame">
-        <form class="form" action="/spots/edit/{{spot._id}}" method="POST">
-            <h2 class="edit-image">Edit the spot "{{spot.name}}"</h2>
-            <div class="form-group">
-                <label class="label" for="name">Name</label>
-                <input class="input" id="name" type="text" name="name" required="true" value=" {{spot.name}} ">
-            </div>
-            <div class="form-group">
-                <label class="label" for="ref">Ref</label>
-                <input class="input" id="ref" type="text" name="ref" required="true" value=" {{spot.ref}} ">
-            </div>
-            <div class="form-group">
-                <label class="label" for="address">Address</label>
-                <input class="input" id="address" type="text" name="address" required="true" value=" {{spot.address}}">
-            </div>
-            <div class="form-group">
-                <label class="label" for="latitude">Latitude</label>
-                <input class="input" id="latitude" type="text" name="latitude" required="true"
-                    value=" {{spot.latitude}} ">
-            </div>
-            <div class="form-group">
-                <label class="label" for="longitude">Longitude</label>
-                <input class="input" id="longitude" type="text" name="longitude" required="true"
-                    value=" {{spot.longitude}} ">
-            </div>
-            <div class="form-group">
-                <label class="label" for="image">Image</label>
-                <input class="input" id="image" type="text" name="image" value="{{spot.image}} ">
-            </div>
-            <div class="form-group">
-                <label class="description" for="description">Description</label>
-                <!-- <input class="input" id="description" type="text" name="description" value=" {{spot.description}} ">
-                Rajouté par Hakim, à valider -->
-                <textarea class="input" id="description" type="text" name="description"
-                    value=" {{spot.description}} "></textarea>
-            </div>
-            <div class="form-group">
-                <label class="label" for="category">Category</label>
-                <input class="input" id="category" type="text" name="category" value=" {{spot.category}} ">
-            </div>
+<div id="createSpotPage" class="page-bkgrnd-white" style="background-image: url('{{randomSpot.image}}')">
+    
+        <form class="form-group element-shdw brd-rds-medium white-grdnt" action="/spots/edit/{{spot._id}}" method="POST">
+                <h2 class="txt-green font-big">Edit the spot "{{spot.name}}"</h2>
+                <section id="all-inputs">
+                        <section>
+                                <article class="inputGroup">
+                                        <div class="one-form-labelNinput">
+                                                <label class="txt-green" for="name">Name</label>
+                                                <input class="frm-input" id="name" type="text" name="name" required="true"  value="{{spot.name}}">
+                                        </div>
+                                        <div class="one-form-labelNinput">
+                                                <label class="txt-green" for="ref">Ref</label>
+                                                <input class="frm-input" id="ref" type="text" name="ref" required="true"  value="{{spot.ref}}">
+                                        </div>
+                                </article>
+                                <div class="one-form-labelNinput">
+                                        <label class="txt-green" for="address">Address</label>
+                                        <input class="frm-input" id="address" type="text" name="address" required="true"  value="{{spot.address}}">
+                                </div>
+                                <article class="inputGroup">
+                                        <div class="one-form-labelNinput">
+                                                <label class="txt-green" for="latitude">Latitude</label>
+                                                <input class="frm-input" id="latitude" type="number" name="latitude" required="true"  value="{{spot.latitude}}">
+                                        </div>
+                                        <div class="one-form-labelNinput">
+                                                <label class="txt-green" for="longitude">Longitude</label>
+                                                <input class="frm-input" id="longitude" type="number" name="longitude" required="true"  value="{{spot.longitude}}">
+                                        </div>
+                                </article> 
 
-            {{#if error}}
-            <p>{{error}}</p>
-            {{/if}}
+                                <article class="inputGroup">
+                                        <div class="one-form-labelNinput">
+                                                <label class="txt-green" for="image">Image</label>
+                                                <input class="frm-input" id="image" type="url" name="image"  value="{{spot.image}}"> 
+                                        </div>
+                                        <div class="one-form-labelNinput">
+                                                <label class="txt-green" for="category">Category</label>
+                                                <input class="frm-input" id="category" type="text" name="category"  value="{{spot.category}}">
+                                        </div>
+                                </article> 
+                        </section>
+                        <section class="one-form-labelNinput">
+                                <label class="txt-green" for="description">Description</label>
+                                <textarea class="txt-area" id="description" type="text" name="description" value="{{spot.description}}"></textarea>
+                        </section>
+                </section>
+                
+                <button class="post-btn">Submit</button>
 
-            <button class="request-box" style="text-align: center;">Submit</button>
+                {{#if error}}
+                <p>{{error}}</p>
+                {{/if}}
         </form>
-    </div>
+  
 </div>

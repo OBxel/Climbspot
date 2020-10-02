@@ -1,0 +1,21 @@
+#signin-up-page {
+/*    border: 1px solid red;*/
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* padding: 20px; */
+}
+
+#sign-form {
+/*    border: 1px solid blue;*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 350px;
+    height: 400px;
+}
+

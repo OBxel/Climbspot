@@ -1,6 +1,6 @@
 const mapCenter = {
-    lat: 47.824905,
-    lng: 2.618787
+    lat: 44.65345,
+    lng:  5
 };
 
 // Initialize and add the map
@@ -9,7 +9,7 @@ function initMapOneSpot() {
     // The map, centred at spotMarker
     var map = new google.maps.Map(
         document.getElementById('map'), {
-            zoom: 4,
+            zoom: 10,
             center: mapCenter
         });
 

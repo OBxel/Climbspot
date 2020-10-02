@@ -1,19 +1,28 @@
-<div class="index-body">
-    <header class="blog-image">
-    </header>
+<!--<header id="blog-image"></header>-->
 
-    <section>
+<div class="page-bkgrnd-white" style="background-image: url('{{randomSpot.image}}')">
 
-        <h1 class="chapter-title">Blog<br /></h1>
+    <section id="blog-page">
 
-        <div class="article-box">
-            {{#each articles}}
-            <h4>{{this.date}}</h4>
-            <h1>{{this.title}}</h1>
-            <h4>{{this.text}}</h4>
-            <h5>{{this.author}}</h5>
-            <img src="{{this.image}}" style="width: 75%; margin-bottom: 50px;">
-            {{/each}}
+        <h1 class="txt-green font-big">Blog<br /></h1>
+
+
+        {{#each articles}}
+        <div id="blog-post" class="txt-black brd-rds-medium element-shdw white-grdnt">
+            <div id="blog-article">
+                <div id="blog-content">
+                    <h2 id="post-title" class="font-medium">{{this.title}}</h2>
+                    <p id="article-speech" class="font-small">{{this.text}}</p>
+                </div>
+                <div id="blog-credit">
+                    <span id="post-author" class="font-micro">{{this.author}}</span>
+                    <span id="post-date" class="font-micro">{{this.date}}</span>
+                </div>
+            </div>
+            <div id="post-image-div" style="background-image: url('{{this.image}}')"></div>
         </div>
+        {{/each}}
 
     </section>
+
+</div>
