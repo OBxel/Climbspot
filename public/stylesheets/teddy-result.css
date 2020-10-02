@@ -2,7 +2,7 @@
 /* ---------------------------------------------------------------- */
 
 
-#result-page{
+#result-page {
         /* border: 3px solid green; */
         background-size: cover;
         background-position: bottom;
@@ -29,9 +29,9 @@
         margin: 0 auto;
         text-align: left;
         text-shadow: 0px 0px 8px black;
-    }
+}
 
-#speech > p {
+#speech>p {
         width: 60%;
 }
 
@@ -47,30 +47,35 @@
 }
 
 #map {
-        /* border: 1px solid red; */
-        height: 30vh;
-        width: 80%;
-        margin: 0 auto;
-    }
+        border: 1px solid green;
+        height: 400px;
+        width: 70%;
+        border-radius: 0px 0px 12px 12px;
+        box-shadow: 1px 6px 11px gray;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 150px;
+}
 
 #comment-layout {
         /* border: 1px solid green; */
-        width:100vw;
+        width: 70vw;
+        margin: 40px auto;
         display: flex;
         flex-wrap: wrap;
         justify-content: space-around;
         /* box-shadow: inset 0px -100px 200px black; */
-       
+
 }
 
 
 #comment-section {
         /* border: 1px solid green; */
-        width: 750px;
+        /* width: 750px; */
         display: flex;
         flex-direction: column;
         align-items: center;
-        margin: 40px;
+        /* margin: 40px; */
 }
 
 #comment-info {
@@ -78,7 +83,7 @@
         display: flex;
         flex-direction: column;
         /* justify-content: center; */
-        
+
 
 }
 
@@ -96,9 +101,9 @@
 }
 
 #one-comment {
-        
+
         width: 700px;
-        margin: 10px;
+        margin: 10px 0;
         /* padding: 6px; */
 }
 
@@ -113,7 +118,7 @@
         align-items: center;
 }
 
-#down-arrow > img {
+#down-arrow>img {
         width: 50px;
         height: 100%;
 }
@@ -126,8 +131,8 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        margin: 40px;
-        
+        /* margin: 40px; */
+
 }
 
 #form-comment {
@@ -158,10 +163,10 @@
         #result-detail {
                 height: 100vh;
                 width: 100vw;
-                
+
         }
 
-        #speech > p {
+        #speech>p {
                 width: 100%;
         }
 
@@ -181,8 +186,10 @@
         }
 
         #comment-layout {
-                        background-color: white;
-                        box-shadow: none;
+                background-color: white;
+                width: 100vw;
+                box-shadow: none;
+                padding: 20px 0 20px 0;
         }
 
         #comment-section {
@@ -231,7 +238,7 @@
 
         #form-comment {
                 width: 100vw;
-                border-radius:0;
+                border-radius: 0;
         }
-       
+
 }

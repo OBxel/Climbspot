@@ -1,40 +1,31 @@
-<div class="sign-background2">
-    <section class="formCard">
-        <form class="sign-in-form2" action="/auth/signup" method="POST">
-            <h2 class="sign-title">My profile</h2>
+<div id="signin-up-page" class="page-bkgrnd-white" style="background-image: url('{{randomSpot.image}}')"> 
+    
+    <section>
 
-            <div>
-                <label class="label" for="username">Username</label>
-                <input class="form-inputHakim1" type="text" name="username" placeholder="Your username" required="true"
-                    {{!-- value="toto" --}}>
-            </div>
-            <div>
-                <label class="label" for="email">Email</label>
-                <input class="form-inputHakim1" type="text" name="email" placeholder="Your email" required="true"
-                    {{!-- value="toto@gmail.com" --}}>
-            </div>
-            <div>
-                <label class="label" for="firstName">First name</label>
-                <input class="form-inputHakim1" type="text" name="firstName" placeholder="Your firstName"
-                    required="true" {{!-- value="toto" --}}>
-            </div>
-            <div>
-                <label class="label" for="lastName">Last name</label>
-                <input class="form-inputHakim1" type="text" name="lastName" placeholder="Your lastName" required="true"
-                    {{!-- value="tata" --}}>
-            </div>
-            <div>
-                <label class="label" for="aboutMe">About me</label>
-                <input class="form-inputHakim1" type="text" name="aboutMe" placeholder="aboutMe" required="true"
-                    {{!-- value="I am Toto the best climbman in France!!!" --}}>
-            </div>
-            <div>
-                <label class="label" for="password">Pasword</label>
-                <input class="form-inputHakim2" type="password" name="password" placeholder="*********" required="true"
-                    {{!-- value="1234" --}}>
-            </div>
+        {{#if error}}
+        <p>{{error}}</p>
+        {{/if}}
+    
+        <form id="sign-form" class="white-grdnt element-shdw brd-rds-medium" action="/auth/signup" method="POST">
+            <span class="font-big txt-green">Edit profile</span>
+           
 
-            <button class="sign-btn">Submit</button>
+            
+                <label for="username">Username</label>
+                <input type="text" class="frm-input" name="username" placeholder="Your username" required="true" value="{{user.username}}">
+
+           
+                <label for="email">Email</label>
+                <input type="text" class="frm-input" name="email" placeholder="Your email" value="{{user.email}}" required="true">
+
+            
+                <label for="password">Password</label>
+                <input type="password" class="frm-input" name="password" placeholder="*********" required="true">
+    
+            {{#if errorMessage}}
+            <div>{{errorMessage}}</div>
+            {{/if}}
+            <button class="post-btn">Submit</button>
         </form>
     </section>
 </div>

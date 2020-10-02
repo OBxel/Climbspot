@@ -1,9 +1,86 @@
-.about-image {
-    background-image: url("/images/about-image.jpg");
-    background-size: cover;
-    background-position: center;
-    height: 250px;
-    width: 100%;
-    margin-top: -80px;
-    box-shadow: inset 0px -25px 35px rgba(0, 0, 0, 0.6);
+#about-page {
+  padding: 100px 50px;
+}
+
+#about-intro {
+  /* border: 1px solid red; */
+  width: 60vw;
+  margin:  auto;
+  text-align: justify;
+}
+
+#about-title {
+  margin: 40px;
+}
+
+#about-layout {
+  /* border: 1px solid red; */
+  /* padding: 5vw; */
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.about-divs {
+  /* border: 1px solid blue; */
+  width: 280px;
+  margin: 30px;
+}
+
+.about-pp {
+  width: 200px;
+  margin: 20px;
+}
+
+.about-txts {
+  /* border: 1px solid red; */
+  height: 180px;
+  text-align: justify;
+  margin: auto;
+}
+
+.about-link {
+  width: 30%;
+  margin: 20px auto;
+}
+
+#form-contact {
+  /* border: 1px solid red; */
+  width: 350px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+}
+
+#contact-btn {
+  width: 100px;
+  margin: 20px auto;
+}
+
+@media only screen and (max-width: 766px) {
+  #about-page {
+    padding: 0;
+    margin: 0;
   }
+
+  #about-layout {
+
+  }
+
+  #about-intro {
+    width: 90vw;
+  }
+
+  .about-divs {
+    border-bottom: 1px solid rgb(173, 173, 173);
+    height: auto;
+    width: 90vw;
+    margin: 0 auto;
+  }
+
+  .about-pp {
+    width: 40vw;
+    margin: 20px auto;
+  }
+
+}

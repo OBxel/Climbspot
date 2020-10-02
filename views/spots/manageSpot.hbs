@@ -1,21 +1,16 @@
-<div class="create-image">
-    <div class="white-frame">
-        <div>
-            {{#each spots}}
-            <p>Name : {{this.name}}</p>
-            <p>Ref : {{this.ref}}</p>
-            <p>Adress :{{this.adress}}</p>
-            <p>Lattitude : {{this.latitude}}</p>
-            <p>Longitude : {{this.longitude}}</p>
-            <p>Description : {{this.description}}</p>
-            <p>Category:{{this.category}}</p>
-            <p class="edit-image"><img src="{{this.image}}" style="width: 75%;"></p>
-            <a href="/spots/edit/{{this._id}}"><span style="text-decoration: underline;">Edit</span></a>/ <a
-                class="link" href="/spots/delete/{{this._id}}"><span
-                    style="text-decoration: underline;">Delete</span></a></td>
-            <hr>
-            {{/each}}
 
+    <div id="manageSpotPage" class="page-bkgrnd-white" style="background-image: url('{{randomSpot.image}}')">
+        {{#each spots}}
+        <div id="oneEditSpot" class="brd-rds-medium white-grdnt element-shdw">
+            <div id="editSpotImage" style='background-image: url({{this.image}})' class="brd-rds-small element-shdw-small">
+                <span class="font-small txt-white txt-shdw">Name : {{this.name}}</span>
+                <span class="font-micro txt-white txt-shdw">Ref : {{this.ref}}</span>
+            </div>
+            <div>
+                <a href="/spots/edit/{{this._id}}" class="font-small txt-green">Edit</a> |
+                <a href="/spots/delete/{{this._id}}" class="font-small txt-green">Delete</a>
+            </div>
         </div>
+        {{/each}}
+
     </div>
-</div>

@@ -14,9 +14,22 @@ const requireAdmin = require("../middlewares/requireAdmin");
 // });
 
 router.get("/spots/create", (req, res) => {
-  res.render("spots/createSpot.hbs", {
-    // css: ["form.css"]
-  });
+        Spot.find()
+        .then((spotDB) => {
+                var n = spotDB.length;
+                var randomSpot = spotDB[Math.floor(Math.random() * n)];
+                console.log(randomSpot);
+
+                res.render("spots/createSpot.hbs", {
+                        randomSpot,
+                }); 
+                
+                
+        }) 
+        .catch((err) => {
+                console.log(err);
+        })
+
 });
 
 router.post("/spots/create", (req, res) => {
@@ -39,10 +52,15 @@ router.post("/spots/create", (req, res) => {
 });
 
 router.get("/spots/manage", (req, res) => {
-  Spot.find({})
+  Spot.find()
     .then(dbRes => {
+      var n = dbRes.length;
+      var randomSpot = dbRes[Math.floor(Math.random() * n)];
+      console.log(randomSpot);
+
       res.render("spots/manageSpot.hbs", {
-        spots: dbRes
+        spots: dbRes,
+        randomSpot,
       });
     })
     .catch(err => {
@@ -66,7 +84,8 @@ router.get("/spots/edit/:id", (req, res) => {
   Spot.findById(req.params.id)
     .then(dbResult => {
       res.render("spots/editSpot.hbs", {
-        spot: dbResult
+        spot: dbResult,
+        randomSpot: dbResult
       });
     })
     .catch(dbErr => {

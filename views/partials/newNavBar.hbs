@@ -2,15 +2,15 @@
     {{#if isLoggedIn}}
 
     <div class="nav-bar-in">
-      
+
         <ul id="nav-list">
             <li><a class="nav-item" href="/">Home</a></li>
             <li><a class="nav-item" href="/about">About</a></li>
             <li><a class="nav-item" href="/blog">Blog</a></li>
         </ul>
         <ul class="sign-up-in">
-            <li><a href="userEdit">{{user.username}}</a></li>
-            {{!-- <li><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">{{user.username}}</a></li> --}}
+            <li><a href="/userEdit">{{user.username}}</a></li>
+            
             <li><a class="nav-link" href="/auth/logout">Log out</a></li>
         </ul>
     </div>
@@ -41,8 +41,9 @@
     <div>
     <a href="javascript:void(0);" class="mobile-icon" onclick="myFunction()">
             <!--<i class="fa fa-bars"></i>-->
-            <img src="/images/mobile-menu-icon.png" style="background-color: rgba(201, 76, 76, 0);">
+           <img src="../images/mobile-menu-icon.png" style="background-color: rgba(201, 76, 76, 0);" alt="">
         </a>
+
         </div>
     {{/if}}
 </nav>
