@@ -98,7 +98,7 @@ const spots = [{
     address: "sichuan",
     latitude: 29.3231,
     longitude: 100.053,
-    image: "https://lh3.googleusercontent.com/proxy/i-LmEi8N6wYlro0BA7067g7ZDmPQDOzTyiHrb2WPWoLHR-b53JbR5LEYzlDC_A6PDRSOMNuwXxeyZIMzKAWkI_S5M9sAkXvN",
+    image: "https://exploreclimbrepeat.files.wordpress.com/2015/06/expeditions-71.jpg",
     description: "Hidden 6 hours south of Beijing is a spectacular gorge system known as the Guoliang National Park. The gorge is part of the Taihang Mountains in central China. It is a world away from the heavy industry that sprawls from overpopulated Chinese cities east of the range. In 2009, the area was put on the radar by one of China’s first rock climbing festivals. The gorge system, unfortunately, fell off the radar after the festival. The spotlight turned to other climbing destinations, but the massive gorge system at Guoliang could not be ignored for too long.",
     comments: [],
     category: "VB, V9"
