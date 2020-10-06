@@ -1,10 +1,7 @@
-#formDiv {
-        
-}
+#formDiv {}
 
 #createSpotPage {
-        width: 100vw;
-        height: 100vh;
+        padding: 150px 30px;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -12,7 +9,7 @@
 
 #formLeftSection {
         /* border: 1px solid blue; */
-        
+
 }
 
 .inputGroup {
@@ -34,4 +31,3 @@
 #address {
         width: 630px
 }
-

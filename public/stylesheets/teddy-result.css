@@ -47,7 +47,7 @@
 }
 
 #map {
-        border: 1px solid green;
+        /* border: 1px solid green; */
         height: 400px;
         width: 70%;
         border-radius: 0px 0px 12px 12px;

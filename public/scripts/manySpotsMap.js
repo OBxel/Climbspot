@@ -1,6 +1,6 @@
 const mapCenter = {
     lat: 44.65345,
-    lng:  5
+    lng: 5
 };
 
 // Initialize and add the map
@@ -15,6 +15,7 @@ function initMapOneSpot() {
 
     // The marker, positioned at spotMarker
     axios.get("/api/spots/").then(apiRes => {
+        console.log(apiRes);
         const spots = apiRes.data;
         spots.forEach(spot => {
             var marker = new google.maps.Marker({

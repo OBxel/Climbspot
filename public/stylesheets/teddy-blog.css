@@ -15,7 +15,7 @@
 }
 
 #blog-post {
-        /* border: 1px solid rgb(206, 206, 206); */
+        /* border: 1px solid green; */
         width: 60vw;
         height: 300px;
         text-align: left;
@@ -33,6 +33,7 @@
 
 #blog-article {
         /* border: 1px solid red; */
+        flex-direction: column;
         width: 45%;
         margin: 20px;
 }
@@ -85,7 +86,7 @@
                 align-items: center;
         }
 
-        #blog-article{
+        #blog-article {
                 width: 90%;
                 margin: 0 0 10px 0;
         }
@@ -93,6 +94,7 @@
         #post-title {
                 width: 100%;
         }
+
         #article-speech {
                 height: 100%;
                 width: 100%;

@@ -27,17 +27,27 @@
             <div class="selection-grid">
 
                 <h3 style="margin-top: 5px;">voici notre selection...</h3>
+                <div id="random_Panel">
+                    {{#each randomXY}}
+                    <div id="random_Box_Post" class="txt-black brd-rds-medium element-shdw white-grdnt">
+                        <div id="random_Box_Article">
+                            <div id="random_Box_Content">
+                                <h4 id="random_Box_Title" class="font-small">{{this.name}}</h4>
+                                <p id="random_Box_Speech">Lat : {{this.latitude}}</p>
+                                <p id="random_Box_Speech">Long : {{this.longitude}}</p>
+                            </div>
 
-                <div id="random_Box" style="background-image: url({{randomSpot.image}});">Name lat long</div>
-                <div id="random_Box" style="background-image: url({{randomSpot.image}});">Name lat long</div>
-                <div id="random_Box" style="background-image: url({{randomSpot.image}});">Name lat long</div>
-
+                        </div>
+                        <div id="random_Box_Image" style="background-image: url({{this.image}})"></div>
+                    </div>
+                    {{/each}}
+                </div>
             </div>
-
-            <div id="map"></div>
-            <div><br /></div>
-        </section>
-
-
     </div>
+
+    <div id="map"></div>
+    <div><br /></div>
+    </section>
+
+
 </div>

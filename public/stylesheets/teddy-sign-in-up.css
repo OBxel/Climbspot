@@ -1,6 +1,6 @@
 #signin-up-page {
-/*    border: 1px solid red;*/
-    width: 100vw;
+    /*    border: 1px solid red;*/
+    /* width: 100vw; */
     height: 100vh;
     display: flex;
     flex-direction: column;
@@ -10,7 +10,7 @@
 }
 
 #sign-form {
-/*    border: 1px solid blue;*/
+    /*    border: 1px solid blue;*/
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -18,4 +18,3 @@
     width: 350px;
     height: 400px;
 }
-

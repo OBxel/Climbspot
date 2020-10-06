@@ -157,16 +157,11 @@
     }
   
     .nav-bar-in {
-<<<<<<< HEAD
-      display: none;
-
-=======
       /* display: flex;
       align-items: initial;
       display: inline-block;
       margin-top: 35px; */
       display: none;
->>>>>>> 76d343787148b036822715543b283b15e95b9eda
     }
   
     #nav-list {

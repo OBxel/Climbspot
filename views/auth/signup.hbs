@@ -1,30 +1,37 @@
-<div id="signin-up-page" class="page-bkgrnd-white" style="background-image: url('{{randomSpot.image}}')"> 
-    
+<header class="home-image">
+    <div><a href="/">
+            <h1 class="home-logo">ClimbSpot.</h1>
+        </a></div>
+</header>
+{{>newNavBar}}
+
+<div id="signin-up-page" class="page-bkgrnd-white" style="background-image: url('{{randomSpot.image}}')">
+
     <section>
 
         {{#if error}}
         <p>{{error}}</p>
         {{/if}}
-    
+
         <form id="sign-form" class="white-grdnt element-shdw brd-rds-medium" action="/auth/signup" method="POST">
             <span class="font-big txt-green">Sign up</span>
-           
 
-            
-                <label for="username">Username</label>
-                <input type="text" class="frm-input" name="username" placeholder="Your username" required="true">
 
-           
-                <label for="email">Email</label>
-                <input type="text" class="frm-input" name="email" placeholder="Your email" required="true">
 
-            
-                <label for="password">Password</label>
-                <input type="password" class="frm-input" name="password" placeholder="*********" required="true">
-            
-            
-                <a href="/auth/signup">Already have an account? ? Sign in !</a>
-            
+            <label for="username">Username</label>
+            <input type="text" class="frm-input" name="username" placeholder="Your username" required="true">
+
+
+            <label for="email">Email</label>
+            <input type="text" class="frm-input" name="email" placeholder="Your email" required="true">
+
+
+            <label for="password">Password</label>
+            <input type="password" class="frm-input" name="password" placeholder="*********" required="true">
+
+
+            <a href="/auth/signup">Already have an account? ? Sign in !</a>
+
 
             {{#if errorMessage}}
             <div>{{errorMessage}}</div>
