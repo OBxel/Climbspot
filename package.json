@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "start": "node ./bin/www",
+    "start": "node --trace-warnings ./bin/www",
     "dev": "NODE_ENV=dev nodemon ./bin/www -e js,hbs"
   },
   "dependencies": {
@@ -12,6 +12,7 @@
     "connect-flash": "^0.1.1",
     "connect-mongo": "^3.2.0",
     "cookie-parser": "^1.4.5",
+    "count": "^0.1.8",
     "debug": "~2.6.9",
     "dotenv": "^8.2.0",
     "express": "~4.16.1",
@@ -19,10 +20,11 @@
     "gitignore": "^0.6.0",
     "hbs": "^4.1.1",
     "http-errors": "~1.6.3",
-    "mongoose": "^5.9.10",
+    "jade": "^1.11.0",
+    "mongoose": "^5.10.8",
     "mongoose-unique-validator": "^2.0.3",
     "morgan": "~1.9.1",
-    "nodemon": "^2.0.3"
+    "nodemon": "^2.0.4"
   },
   "devDependencies": {
     "validator": "^13.1.1"
