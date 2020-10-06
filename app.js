@@ -1,4 +1,5 @@
 require("dotenv").config();
+require("mongodb")
 require("./config/dbConnection");
 require("./models/User");
 
