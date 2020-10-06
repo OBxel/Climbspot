@@ -10,7 +10,6 @@ router.get("/blog", (req, res) => {
         .then((spotDB) => {
           var n = spotDB.length;
           var randomSpot = spotDB[Math.floor(Math.random() * n)];
-          console.log(randomSpot);
 
           res.render("blog", {
             articles: articleDB,

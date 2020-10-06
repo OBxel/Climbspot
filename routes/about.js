@@ -4,20 +4,19 @@ const Spot = require('../models/Spot')
 
 router.get("/about", (req, res) => {
         Spot.find()
-        .then((spotDB) => {
-                var n = spotDB.length;
-                var randomSpot = spotDB[Math.floor(Math.random() * n)];
-                console.log(randomSpot);
+                .then((spotDB) => {
+                        var n = spotDB.length;
+                        var randomSpot = spotDB[Math.floor(Math.random() * n)];
 
-                res.render("about", {
-                        randomSpot,
-                }); 
-                
-                
-        }) 
-        .catch((err) => {
-                console.log(err);
-        })
+                        res.render("about", {
+                                randomSpot,
+                        });
+
+
+                })
+                .catch((err) => {
+                        console.log(err);
+                })
 });
 
 

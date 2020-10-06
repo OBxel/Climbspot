@@ -5,12 +5,7 @@ const Spot = require("../models/Spot")
 router.get("/useredit", (req, res) => {
   Spot.find()
     .then((spotDB) => {
-      var n = spotDB.length;
-      var randomSpot = spotDB[Math.floor(Math.random() * n)];
-
-      res.render("userEdit", {
-        randomSpot
-      });
+      res.render("userEdit", {});
     })
 
     .catch(err => console.log(err))

@@ -2,31 +2,35 @@ const express = require("express");
 const router = new express.Router();
 
 const bcrypt = require("bcrypt");
-const User = require("../models/User");
 
+const User = require("../models/User");
 const Spot = require('../models/Spot');
 
 router.get("/signin", (req, res) => {
-    Spot.find()
+  Spot.find()
     .then((dbResult) => {
-        var n = dbResult.length;
-        var randomSpot = dbResult[Math.floor(Math.random() * n)];
-        console.log(randomSpot)
-        res.render("auth/signin", {
-            randomSpot,
-        });
+      var n = dbResult.length;
+      var randomSpot = dbResult[Math.floor(Math.random() * n)];
+      res.render("auth/signin", {
+        randomSpot,
+      });
     })
     .catch(err => console.log(err))
 });
 
 router.post("/signin", (req, res) => {
-  const { email, password } = req.body;
+  const {
+    email,
+    password
+  } = req.body;
   User.findOne({
-    email: email,
-  })
+      email: email,
+    })
     .then((findUser) => {
       if (!findUser) {
-        return res.status(400).json({ message: "invalid email !" });
+        return res.status(400).json({
+          message: "invalid email !"
+        });
       }
 
       if (bcrypt.compareSync(password, findUser.password)) {
@@ -44,36 +48,44 @@ router.post("/signin", (req, res) => {
 });
 
 router.get("/signup", (req, res) => {
-    Spot.find()
+  Spot.find()
     .then((dbResult) => {
-        var n = dbResult.length;
-        var randomSpot = dbResult[Math.floor(Math.random() * n)];
-        console.log(randomSpot)
-        res.render("auth/signup", {
-            randomSpot,
-        });
+      var n = dbResult.length;
+      var randomSpot = dbResult[Math.floor(Math.random() * n)];
+      res.render("auth/signup", {
+        randomSpot,
+      });
     })
     .catch(err => console.log(err))
 });
 
 router.post("/signup", (req, res) => {
-  const { username, email, password, role } = req.body;
+  const {
+    username,
+    email,
+    password,
+    role
+  } = req.body;
 
-  User.findOne({ username })
+  User.findOne({
+      username
+    })
     .then((found) => {
       if (found) {
         console.log("Username already taken");
-        res.render("auth/signup",{
-          errorMessage : "Username already taken",
+        res.render("auth/signup", {
+          errorMessage: "Username already taken",
         })
       }
       console.log("username valid");
 
-      User.findOne({ email })
+      User.findOne({
+          email
+        })
         .then((found) => {
           if (found) {
             console.log("Email already taken");
-            res.render("auth/signup",{
+            res.render("auth/signup", {
               errorMessage: "Email already taken",
             })
           }

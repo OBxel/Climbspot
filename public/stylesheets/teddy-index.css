@@ -18,7 +18,10 @@
 
 #random_Box_Title {
     /* border: 1px solid pink; */
-    font-size: 15px;
+    margin-top: 1px;
+    margin-left: 10px;
+    text-align: left;
+    font-size: 14px;
     font-weight: bold;
     text-decoration: underline;
     width: 90%;
@@ -26,6 +29,10 @@
 
 #random_Box_Speech {
     /* border: 1px solid orange; */
+    font-size: 12px;
+    margin-top: 1px;
+    margin-left: 10px;
+    text-align: left;
     width: 90%;
 }
 

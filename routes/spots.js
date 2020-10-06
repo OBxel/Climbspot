@@ -4,31 +4,21 @@ const Spot = require("../models/Spot");
 const requireAuth = require("../middlewares/requireAuth");
 const requireAdmin = require("../middlewares/requireAdmin");
 
-//Read
-// router.get("/spots", (req, res) => {
-//   Spot.find({})
-//     .then(dbRes => {})
-//     .catch(err => {
-//       console.log("err");
-//     });
-// });
-
 router.get("/spots/create", (req, res) => {
-        Spot.find()
-        .then((spotDB) => {
-                var n = spotDB.length;
-                var randomSpot = spotDB[Math.floor(Math.random() * n)];
-                console.log(randomSpot);
+  Spot.find()
+    .then((spotDB) => {
+      var n = spotDB.length;
+      var randomSpot = spotDB[Math.floor(Math.random() * n)];
 
-                res.render("spots/createSpot.hbs", {
-                        randomSpot,
-                }); 
-                
-                
-        }) 
-        .catch((err) => {
-                console.log(err);
-        })
+      res.render("spots/createSpot.hbs", {
+        randomSpot,
+      });
+
+
+    })
+    .catch((err) => {
+      console.log(err);
+    })
 
 });
 
@@ -56,7 +46,6 @@ router.get("/spots/manage", (req, res) => {
     .then(dbRes => {
       var n = dbRes.length;
       var randomSpot = dbRes[Math.floor(Math.random() * n)];
-      console.log(randomSpot);
 
       res.render("spots/manageSpot.hbs", {
         spots: dbRes,
@@ -101,14 +90,12 @@ router.post("/spots/edit/:id", (req, res) => {
     req.body.longitude === "" ||
     req.body.image === ""
   ) {
-    console.log("capoue");
     res.redirect(`/spots/edit/${req.params.id}`);
   } else {
     Spot.findByIdAndUpdate(req.params.id, req.body, {
-      new: true
-    })
+        new: true
+      })
       .then(dbResult => {
-        console.log(dbResult);
         res.redirect("/spots/manage");
       })
       .catch(dbErr => {
