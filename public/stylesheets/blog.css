@@ -1,5 +1,4 @@
 #blog-page {
-        /* border: 1px solid grey; */
         margin: 2%;
         padding: 2%;
 }
@@ -15,7 +14,6 @@
 }
 
 #blog-post {
-        /* border: 1px solid green; */
         width: 60vw;
         height: 300px;
         text-align: left;
@@ -32,29 +30,23 @@
 }
 
 #blog-article {
-        /* border: 1px solid red; */
         flex-direction: column;
         width: 45%;
         margin: 20px;
 }
 
 #blog-content {
-        /* border: 1px solid red; */
         height: 220px;
         overflow: auto;
         margin: 0 0 10px 0;
 }
 
 #article-speech {
-        /* border: 1px solid blue; */
-        /* height: 160px; */
         width: 85%;
         margin: 0 0 20px 0;
-        /* padding: 10px 0 30px 0; */
 }
 
 #blog-credit {
-        /* border: 1px solid red; */
         margin: auto;
 }
 
@@ -63,7 +55,6 @@
 }
 
 #post-image-div {
-        /* border: 1px solid blue; */
         border-radius: 0 9px 9px 0;
         height: 100%;
         width: 90%;

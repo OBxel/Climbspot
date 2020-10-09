@@ -1,91 +1,222 @@
-.result-background {
-    filter: blur(5px) grayscale(20%) brightness(120%);
-    -webkit-filter: blur(5px) grayscale(20%) brightness(120%);
-    width: 100vw;
-    height: 100vh;
+/* DESKTOP VERSION */
+/* ---------------------------------------------------------------- */
+
+
+#result-page {
+        background-size: cover;
+        background-position: bottom;
+        background-repeat: no-repeat;
+        box-shadow: inset 0px -300px 900px rgba(0, 0, 0, 0.705);
 }
 
-.result-card {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    border-radius: 15px;
-    background-color: white;
-    font-weight: bold;
-    box-shadow: 0px 20px 80px black;
-    z-index: 2;
-    margin-top: 20px;
-    width: 90%;
-    padding: 0px;
-    text-align: center;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    justify-self: center;
+#result-detail {
+        height: 60vh;
+        width: 80vw;
+        margin: 0 auto;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        display: flex;
+        justify-content: left;
+        align-items: flex-end;
 }
 
-.pix-n-map {
-    border: 1px solid gray;
-    min-width: 360px;
-    width: 42%;
-    margin-left: 0px;
-    margin-right: 0px;
-    border-radius: 15px 0px 0px 15px;
-    box-shadow: 2px 0px 20px -5px black;
+#speech {
+        width: 90%;
+        margin: 0 auto;
+        text-align: left;
+        text-shadow: 0px 0px 8px black;
 }
 
-.pix-n-detail {
-    z-index: 10;
-    background-color: dimgray;
-    height: 300px;
-    border-radius: 15px 0px 0px 0px;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    display: flex;
-    justify-content: center;
-    align-items: flex-end;
-    color: white;
-    box-shadow: inset 0px -70px 150px 15px black;
+#speech>p {
+        width: 60%;
 }
 
-.speech {
-    z-index: 50;
-    padding: 20px;
-    width: 100%;
-    text-align: left;
-    text-shadow: 1px 9px 12px black;
+#geoloc {
+        border: 2px solid white;
+        border-radius: 30px;
+        padding: 0 5px;
+        width: 270px;
+        height: 25px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
 }
 
-.comment-n-post {
-    height: 450px;
-    min-width: 360px;
-    width: 55%;
-    margin-right: 10px;
+#map {
+        height: 400px;
+        width: 70%;
+        border-radius: 0px 0px 12px 12px;
+        box-shadow: 1px 6px 11px gray;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 150px;
 }
 
-.comment-section {
-    width: 100%;
-    height: 360px;
-    margin-top: 20px;
-    overflow: auto;
-    box-shadow: inset 0px -0px 15px 15px white;
+#comment-layout {
+        width: 70vw;
+        margin: 40px auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
 }
 
-.comment-btn {
-    background: linear-gradient(#427a59, #035f87);
-    color: white;
-    font-size: 18px;
-    border: none;
-    width: 200px;
-    height: 37px;
-    border-radius: 30px;
-    position: absolute;
-    bottom: 4%;
-    right: 2%;
-    box-shadow: 0px 2px 3px grey;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+
+#comment-section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+}
+
+#comment-info {
+        display: flex;
+        flex-direction: column;
+}
+
+#comment-counter {
+        margin: auto;
+}
+
+#add-comment {
+        width: 0;
+        height: 0;
+        font-size: 0;
+        margin: 0;
+        border-radius: 0px 30px 30px 0;
+}
+
+#one-comment {
+        width: 700px;
+        margin: 10px 0;
+}
+
+#down-arrow {
+        visibility: hidden;
+        width: 100%;
+        height: 10px;
+        margin: 5px auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+}
+
+#down-arrow>img {
+        width: 50px;
+        height: 100%;
+}
+
+/* comment window */
+
+#comment-window {
+        width: 350px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+}
+
+#form-comment {
+        width: 350px;
+        height: 350px;
+}
+
+#comment-area {
+        width: 300px;
+        height: 150px;
+}
+
+#comment-btn {
+        margin: 5px auto;
+}
+
+/* MOBBILE VERSION */
+/* ------------------------------------------------------------- */
+
+
+@media only screen and (max-width: 766px) {
+        #result-page {
+                height: 100vh;
+                box-shadow: inset 0px -100px 200px black;
+        }
+
+        #result-detail {
+                height: 100vh;
+                width: 100vw;
+
+        }
+
+        #speech>p {
+                width: 100%;
+        }
+
+        #geoloc {
+                margin: 40px auto;
+        }
+
+        #map {
+                width: 100vw;
+                border-radius: 0;
+                box-shadow: none;
+        }
+
+        #down-arrow {
+                visibility: visible;
+                margin: 10px auto;
+        }
+
+        #comment-layout {
+                background-color: white;
+                width: 100vw;
+                box-shadow: none;
+                padding: 20px 0 20px 0;
+        }
+
+        #comment-section {
+                margin: none;
+        }
+
+        #comment-info {
+                flex-direction: row;
+                width: 100vw;
+                height: 80px;
+        }
+
+        #one-comment {
+                width: 94vw;
+                margin: 5px auto;
+        }
+
+        #comment-counter {
+                width: 50vw;
+                height: 50px;
+                border-radius: 8px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin: 10px 10px 10px 10px;
+                padding: 0;
+        }
+
+        #add-comment {
+                width: 50vw;
+                height: 50px;
+                border-radius: 8px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin: 10px 10px 10px 0;
+                padding: 0;
+                font-size: 12px;
+        }
+
+        #comment-window {
+                width: 100vw;
+                margin: 0;
+                border-radius: 0;
+        }
+
+        #form-comment {
+                width: 100vw;
+                border-radius: 0;
+        }
+
 }

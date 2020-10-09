@@ -48,17 +48,6 @@ function checklogStatus(req, res, next) {
 
 app.use(checklogStatus);
 
-//middleware custom same as function checklogStatus
-// app.use((req, res, next) => {
-//   if (req.session.currentUser) {
-//     res.locals.user = req.session.currentUser;
-//     res.locals.isLoggedIn = true;
-//   } else {
-//     res.locals.isLoggedIn = false;
-//   }
-//   next();
-// });
-
 // connect to database
 mongoose
   .connect(process.env.MONGODB_URI, {
@@ -84,15 +73,6 @@ app.use("/", require("./routes/result"));
 app.use("/", require("./routes/about"));
 app.use("/", require("./routes/blog"));
 app.use("/", require("./routes/userEdit"));
-// Ligne ci-dessous rajouté par Hakim
-
-// app.use("/auth", require("./routes/teddy-auth"));
-// app.use("/", require("./routes/teddy-result"));
-// app.use("/", require("./routes/teddy-blog"));
-// app.use("/", require("./routes/teddy-about"));
-// app.use("/", require("./routes/teddy-index"));
-// app.use("/", require("./routes/teddy-spots"));
-// app.use("/", require("./routes/teddy-userEdit"));
 
 app.locals.site_url = process.env.SITE_URL;
 // catch 404 and forward to error handler

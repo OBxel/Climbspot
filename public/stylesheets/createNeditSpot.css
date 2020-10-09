@@ -7,13 +7,7 @@
         justify-content: center;
 }
 
-#formLeftSection {
-        /* border: 1px solid blue; */
-
-}
-
 .inputGroup {
-        /* border: 1px solid green; */
         display: flex;
         flex-direction: row;
         align-items: center;
@@ -21,7 +15,6 @@
 }
 
 #all-inputs {
-        /* border: 1px solid red; */
         display: flex;
         flex-direction: row;
         align-items: center;
