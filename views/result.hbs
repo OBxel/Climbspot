@@ -1,6 +1,8 @@
 <div id="showOnMap" data-latitude={{searchresultdb.latitude}} data-longitude={{searchresultdb.longitude}}>
 </div>
 
+<div id="result-page-bgrnd" class="page-bkgrnd-black" style="background-image: url('{{searchresultdb.image}}')">
+    
 <header class="home-image">
     <div><a href="/">
             <h1 class="home-logo">ClimbSpot.</h1>
@@ -8,11 +10,10 @@
 </header>
 {{>newNavBar}}
 
-<div class="page-bkgrnd-black" style="background-image: url('{{searchresultdb.image}}')">
 
-    <article>
+    
 
-        <div id="result-detail" class="">
+        <div id="top-result-section" class="">
             <div id="speech" class="txt-white">
                 <h1 class="font-big">{{searchresultdb.name}}</h1>
                 <p class="font-small">{{searchresultdb.description}}</p>
@@ -22,53 +23,52 @@
                 <div id="down-arrow">
                     <img src="../images/down-arrow-white.png" alt="down arrow"></img>
                 </div>
-
             </div>
-
+            
+            <div id="map" class="brd-rds-medium element-shdw-strong" style=" border-radius: 12px; margin: 20px"></div>
+        
         </div>
 
-        <div id="map" class="brd-rds-medium element-shdw-strong"></div>
+            
+        <article id="bottom-result-section" class="white-grdnt">
+    
+    
+            <section id="comments-section">
+                <section id="comments-n-count">
+                    
+                    <div id="all-comments" class="txt-area">                    
+                        {{#each searchresultdb.comments}}
+                        <div id="one-comment" class="light-brd brd-rds-small element-shdw white-grdnt">
+        
+                            <span class="txt-green font-small">{{this.username.username}}</span>:<br>
+                            <span class="txt-black font-micro">{{this.content}}</span><br>
+        
+                        </div>
+                        {{/each}}
+                    </div>
 
-
-
-
-        <section id="comment-layout">
-            <section id="comment-section">
-
-                <section id="comment-info">
-                    <span id="comment-counter" class="opt-btn"> {{searchresultdb.comments.length}} comment(s) </span>
-                    <a href="/result/add-comment/{{searchresultdb._id}}" id="add-comment" class="post-btn"> + add a
-                        comment </a>
-                </section id>
-
-
-                {{#each searchresultdb.comments}}
-                <div id="one-comment" class="light-brd brd-rds-small element-shdw white-grdnt">
-
-                    <span class="txt-green font-small">{{this.username.username}}</span>:<br>
-                    <span class="txt-black font-micro">{{this.content}}</span><br>
-
-                </div>
-                {{/each}}
-
-
-            </section>
-
-            <section id="comment-window">
-                <form id="form-comment" class="brd-rds-small white-grdnt element-shdw" autocomplete="off" method="POST"
-                    action="/result/add-comment/{{searchresultdb_edit._id}}">
-                    <h2 class="txt-green font-medium">Add a comment</h2>
-
-
+                    <div id="comment-info">
+                        <span class="font-small" style="height: 40px; padding: 0 15px;">{{searchresultdb.comments.length}} comment(s) </span>
+                        <a href="/result/add-comment/{{searchresultdb._id}}" id="add-comment" class="post-btn"> + add a
+                            comment </a>
+                    </div>
+                </section>
+                
+                <form id="form-comment" class=" autocomplete="off" method="POST"
+                    action="/result/add-comment/{{searchresultdb._id}}">
+                    <!-- <h2 class="txt-green font-medium">Add a comment</h2> -->
+    
+    
                     <textarea id="comment-area" class="txt-area txt-black font-small" type="text" name="content"
                         placeholder="write your comment just right here" required="true"
                         value="some comment"></textarea>
-
-
+    
+    
                     <button id="comment-btn" class="post-btn">post your comment</button>
                 </form>
             </section>
 
-        </section>
-    </article>
+        </article>
+
+    
 </div>

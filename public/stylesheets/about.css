@@ -1,18 +1,22 @@
-#about-page {
-  padding: 100px 50px;
+#about-page-bgrnd {
+  /* border: 1px solid orange; */
+  width: 100vw;
+  min-height: 100vh;
 }
 
 #about-intro {
+  /* border: 1px solid dodgerblue; */
   width: 60vw;
-  margin:  auto;
+  margin:  40px auto;
   text-align: justify;
 }
 
 #about-title {
-  margin: 40px;
+  /* margin: 40px; */
 }
 
 #about-layout {
+  /* border: 1px solid red; */
   display:flex;
   flex-wrap: wrap;
   justify-content: space-between;

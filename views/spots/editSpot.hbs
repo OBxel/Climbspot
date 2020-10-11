@@ -1,3 +1,4 @@
+<div id="createSpotPage" class="page-bkgrnd-white" style="background-image: url('{{randomSpot.image}}')">
 <header class="home-image">
         <div><a href="/">
                         <h1 class="home-logo">ClimbSpot.</h1>
@@ -5,9 +6,8 @@
 </header>
 {{>newNavBar}}
 
-<div id="createSpotPage" class="page-bkgrnd-white" style="background-image: url('{{randomSpot.image}}')">
 
-        <form class="form-group element-shdw brd-rds-medium white-grdnt" action="/spots/edit/{{spot._id}}"
+        <form id="edit-form" class="form-group element-shdw brd-rds-medium white-grdnt" action="/spots/edit/{{spot._id}}"
                 method="POST">
                 <h2 class="txt-green font-big">Edit the spot "{{spot.name}}"</h2>
                 <section id="all-inputs">

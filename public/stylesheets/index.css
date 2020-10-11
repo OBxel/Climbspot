@@ -46,6 +46,14 @@
     background-repeat: no-repeat;
 }
 
+#map {
+    height: 400px;
+    width: 70%;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 1px 6px 11px gray;
+    margin: 0 auto;
+}
+
 .index-body {
     height: 120%;
     background-image: url("../images/index-background2.jpg");

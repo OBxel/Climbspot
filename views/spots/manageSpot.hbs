@@ -1,3 +1,4 @@
+<div id="manageSpot-bgrnd" class="page-bkgrnd-white" style="background-image: url('{{randomSpot.image}}')">
 <header class="home-image">
     <div><a href="/">
             <h1 class="home-logo">ClimbSpot.</h1>
@@ -5,7 +6,7 @@
 </header>
 {{>newNavBar}}
 
-<div id="manageSpotPage" class="page-bkgrnd-white" style="background-image: url('{{randomSpot.image}}')">
+    <section id="manageSpotPage">
     {{#each spots}}
     <div id="oneEditSpot" class="brd-rds-medium white-grdnt element-shdw">
         <div id="editSpotImage" style='background-image: url({{this.image}})' class="brd-rds-small element-shdw-small">
@@ -18,5 +19,6 @@
         </div>
     </div>
     {{/each}}
+    </section>
 
 </div>
