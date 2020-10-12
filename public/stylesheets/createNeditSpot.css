@@ -1,10 +1,13 @@
 #formDiv {}
 
 #createSpotPage {
-        padding: 150px 30px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
+        height: 100vh;
+}
+
+#edit-form{
+        /* border: 1px solid red; */
+        margin: 50px auto;
+        width: 1000px
 }
 
 .inputGroup {

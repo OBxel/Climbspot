@@ -1,7 +1,8 @@
-#blog-page {
-        margin: 2%;
-        padding: 2%;
+#blog-page-bgrnd {
+        width: 100vw;
 }
+
+
 
 #blog-header {
         background-image: url("/images/blog-image.jpg");
