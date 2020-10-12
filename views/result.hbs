@@ -2,73 +2,73 @@
 </div>
 
 <div id="result-page-bgrnd" class="page-bkgrnd-black" style="background-image: url('{{searchresultdb.image}}')">
-    
-<header class="home-image">
-    <div><a href="/">
-            <h1 class="home-logo">ClimbSpot.</h1>
-        </a></div>
-</header>
-{{>newNavBar}}
+
+    <header class="home-image">
+        <div><a href="/">
+                <h1 class="home-logo">ClimbSpot.</h1>
+            </a></div>
+    </header>
+    {{>newNavBar}}
 
 
-    
 
-        <div id="top-result-section" class="">
-            <div id="speech" class="txt-white">
-                <h1 class="font-big">{{searchresultdb.name}}</h1>
-                <p class="font-small">{{searchresultdb.description}}</p>
-                <h5 id="geoloc" class="font-small element-shdw">lat: {{searchresultdb.latitude}} | lng:
-                    {{searchresultdb.longitude}}</h5>
 
-                <div id="down-arrow">
-                    <img src="../images/down-arrow-white.png" alt="down arrow"></img>
-                </div>
+    <div id="top-result-section" class="">
+        <div id="speech" class="txt-white">
+            <h1 class="font-big">{{searchresultdb.name}}</h1>
+            <p class="font-small">{{searchresultdb.description}}</p>
+            <h5 id="geoloc" class="font-small element-shdw">lat: {{searchresultdb.latitude}} | lng:
+                {{searchresultdb.longitude}}</h5>
+
+            <div id="down-arrow">
+                <img src="../images/down-arrow-white.png" alt="down arrow"></img>
             </div>
-            
-            <div id="map" class="brd-rds-medium element-shdw-strong" style=" border-radius: 12px; margin: 20px"></div>
-        
         </div>
 
-            
-        <article id="bottom-result-section" class="white-grdnt">
-    
-    
-            <section id="comments-section">
-                <section id="comments-n-count">
-                    
-                    <div id="all-comments" class="txt-area">                    
-                        {{#each searchresultdb.comments}}
-                        <div id="one-comment" class="light-brd brd-rds-small element-shdw white-grdnt">
-        
-                            <span class="txt-green font-small">{{this.username.username}}</span>:<br>
-                            <span class="txt-black font-micro">{{this.content}}</span><br>
-        
-                        </div>
-                        {{/each}}
-                    </div>
+        <div id="map" class="brd-rds-medium element-shdw-strong" style=" border-radius: 12px; margin: 20px"></div>
 
-                    <div id="comment-info">
-                        <span class="font-small" style="height: 40px; padding: 0 15px;">{{searchresultdb.comments.length}} comment(s) </span>
-                        <a href="/result/add-comment/{{searchresultdb._id}}" id="add-comment" class="post-btn"> + add a
-                            comment </a>
+    </div>
+
+
+    <article id="bottom-result-section" class="white-grdnt">
+
+
+        <section id="comments-section">
+            <section id="comments-n-count">
+
+                <div id="all-comments" class="txt-area">
+                    {{#each searchresultdb.comments}}
+                    <div id="one-comment" class="light-brd brd-rds-small element-shdw white-grdnt">
+
+                        <span class="txt-green font-small">{{this.username.username}}</span>:<br>
+                        <span class="txt-black font-micro">{{this.content}}</span><br>
+
                     </div>
-                </section>
-                
-                <form id="form-comment" class=" autocomplete="off" method="POST"
-                    action="/result/add-comment/{{searchresultdb._id}}">
-                    <!-- <h2 class="txt-green font-medium">Add a comment</h2> -->
-    
-    
-                    <textarea id="comment-area" class="txt-area txt-black font-small" type="text" name="content"
-                        placeholder="write your comment just right here" required="true"
-                        value="some comment"></textarea>
-    
-    
-                    <button id="comment-btn" class="post-btn">post your comment</button>
-                </form>
+                    {{/each}}
+                </div>
+
+                <div id="comment-info">
+                    <span class="font-small" style="height: 40px; padding: 0 15px;">{{searchresultdb.comments.length}}
+                        comment(s) </span>
+                    <a href="/result/add-comment/{{searchresultdb._id}}" id="add-comment" class="post-btn"> + add a
+                        comment </a>
+                </div>
             </section>
 
-        </article>
+            <form id="form-comment" autocomplete="off" method="POST"
+                action="/result/add-comment/{{searchresultdb._id}}">
+                <!-- <h2 class="txt-green font-medium">Add a comment</h2> -->
 
-    
+
+                <textarea id="comment-area" class="txt-area txt-black font-small" type="text" name="content"
+                    placeholder="write your comment just right here" required="true" value="some comment"></textarea>
+
+
+                <button id="comment-btn" class="post-btn">post your comment</button>
+            </form>
+        </section>
+
+    </article>
+
+
 </div>
