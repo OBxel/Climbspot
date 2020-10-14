@@ -285,10 +285,12 @@ a {
 
 @media only screen and (min-width: 450px) and (max-width: 599px) {}
 
-@media only screen and (min-width: 600px) and (max-width: 1023px) {
+@media only screen and (min-width: 600px) {
         .txt-area {
                 width: 17vw;
-                height: 23vh;
+                /* height: 50vh; */
+                /* max-height: 235px; */
+                height: 235px;
         }
 
         .frm-input-spot {
@@ -298,7 +300,7 @@ a {
 
 @media only screen and (min-width: 768px) and (max-width: 1023px) {}
 
-@media only screen and (min-width: 1024px) {
+/* @media only screen and (min-width: 1024px) {
         .txt-area {
                 width: 17vw;
                 height: 17vh;
@@ -307,4 +309,4 @@ a {
         .frm-input-spot {
                 width: 18vw;
         }
-}
+} */
