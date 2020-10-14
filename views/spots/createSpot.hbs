@@ -1,54 +1,55 @@
 <div id="createSpotPage" class="page-bkgrnd-white" style="background-image: url('{{randomSpot.image}}')">
-<header class="home-image">
-        <div><a href="/">
-                        <h1 class="home-logo">ClimbSpot.</h1>
-                </a></div>
-</header>
-{{>newNavBar}}
+        <header class="home-image">
+                <div><a href="/">
+                                <h1 class="home-logo">ClimbSpot.</h1>
+                        </a></div>
+        </header>
+        {{>newNavBar}}
 
 
-        <form id="edit-form" class="form-group element-shdw brd-rds-medium white-grdnt" action="/spots/create" method="POST">
+        <form id="edit-form" class="form-group element-shdw brd-rds-medium white-grdnt" action="/spots/create"
+                method="POST">
                 <h2 class="txt-green font-big">Create a spot</h2>
                 <section id="all-inputs">
                         <section id="formLeftSection">
                                 <article class="inputGroup">
                                         <div class="one-form-labelNinput">
                                                 <label class="txt-green" for="name">Name</label>
-                                                <input class="frm-input" id="name" type="text" name="name"
+                                                <input class="frm-input-spot" id="name" type="text" name="name"
                                                         required="true">
                                         </div>
                                         <div class="one-form-labelNinput">
                                                 <label class="txt-green" for="ref">Ref</label>
-                                                <input class="frm-input" id="ref" type="text" name="ref"
+                                                <input class="frm-input-spot" id="ref" type="text" name="ref"
                                                         required="true">
                                         </div>
                                 </article>
                                 <div class="one-form-labelNinput">
                                         <label class="txt-green" for="address">Address</label>
-                                        <input class="frm-input" id="address" type="text" name="address"
+                                        <input class="frm-input-spot" id="address" type="text" name="address"
                                                 required="true">
                                 </div>
                                 <article class="inputGroup">
                                         <div class="one-form-labelNinput">
                                                 <label class="txt-green" for="latitude">Latitude</label>
-                                                <input class="frm-input" id="latitude" type="number" name="latitude"
-                                                        required="true">
+                                                <input class="frm-input-spot" id="latitude" type="number"
+                                                        name="latitude" required="true">
                                         </div>
                                         <div class="one-form-labelNinput">
                                                 <label class="txt-green" for="longitude">Longitude</label>
-                                                <input class="frm-input" id="longitude" type="number" name="longitude"
-                                                        required="true">
+                                                <input class="frm-input-spot" id="longitude" type="number"
+                                                        name="longitude" required="true">
                                         </div>
                                 </article>
 
                                 <article class="inputGroup">
                                         <div class="one-form-labelNinput">
                                                 <label class="txt-green" for="image">Image</label>
-                                                <input class="frm-input" id="image" type="url" name="image">
+                                                <input class="frm-input-spot" id="image" type="url" name="image">
                                         </div>
                                         <div class="one-form-labelNinput">
                                                 <label class="txt-green" for="category">Category</label>
-                                                <input class="frm-input" id="category" type="text" name="category">
+                                                <input class="frm-input-spot" id="category" type="text" name="category">
                                         </div>
                                 </article>
                         </section>

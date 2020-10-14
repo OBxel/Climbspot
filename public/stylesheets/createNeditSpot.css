@@ -1,13 +1,13 @@
 #formDiv {}
 
 #createSpotPage {
-        height: 100vh;
+        height: 120vh;
 }
 
-#edit-form{
+#edit-form {
         /* border: 1px solid red; */
         margin: 50px auto;
-        width: 1000px
+        width: 50vw;
 }
 
 .inputGroup {
@@ -25,5 +25,89 @@
 }
 
 #address {
-        width: 630px
+        width: 22vw;
+}
+
+/* @media only screen and (min-width: 280px) and (max-width: 319px) {
+        #edit-form {
+                width: 75vw;
+        }
+} */
+
+/* @media only screen and (min-width: 320px) and (max-width: 359px) {} */
+
+@media only screen and (min-width: 280px) and (max-width: 599px) {
+        #edit-form {
+                width: 80vw;
+        }
+
+        #all-inputs {
+                display: contents;
+                /* flex-direction: row; */
+                /* align-items: center; */
+                /* justify-content: center; */
+        }
+
+
+
+        #address {
+                width: 75vw;
+        }
+
+        #createSpotPage {
+                height: 130vh;
+        }
+
+        /* #all-inputs {
+                display: none;
+                flex-direction: row;
+                align-items: center;
+                justify-content: center;
+        } */
+}
+
+/* @media only screen and (min-width: 375px) and (max-width: 410px) {} */
+
+/* @media only screen and (min-width: 411px) and (max-width: 413px) {
+        #edit-form {
+                width: 80vw;
+        }
+} */
+
+/* @media only screen and (min-width: 414px) and (max-width: 449px) {} */
+
+/* @media only screen and (min-width: 450px) and (max-width: 599px) {} */
+
+@media only screen and (min-width: 600px) and (max-width: 767px) {
+
+        /* #edit-form {
+                width: 80vw;
+        } */
+        #edit-form {
+                width: 70vw;
+        }
+
+        #address {
+                width: 41vw;
+        }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+        #edit-form {
+                width: 70vw;
+        }
+
+        #address {
+                width: 40vw;
+        }
+}
+
+@media only screen and (min-width: 1024px) {
+        #edit-form {
+                width: 70vw;
+        }
+
+        #address {
+                width: 39vw;
+        }
 }
