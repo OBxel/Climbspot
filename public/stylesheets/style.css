@@ -20,16 +20,8 @@
 body {
         padding: 0px;
         margin: 0px;
-        width: 100%;
         font-family: "Montserrat Alternates", sans-serif;
         text-align: center;
-}
-
-@media only screen and (min-width: 1024px) {
-        body {
-
-                height: 600vh;
-        }
 }
 
 a {

@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "start": "node --trace-warnings --trace-deprecation ./bin/www",
-    "dev": "NODE_ENV=dev nodemon ./bin/www -e js,hbs"
+    "dev": "NODE_ENV=dev nodemon --trace-warnings --trace-deprecation ./bin/www -e js,hbs"
   },
   "dependencies": {
     "bcrypt": "^5.0.0",

@@ -1,6 +1,6 @@
 #about-page-bgrnd {
   /* border: 1px solid orange; */
-  width: 100vw;
+  width: 100%;
   min-height: 100vh;
 }
 
@@ -66,10 +66,12 @@
   }
 
   #about-intro {
+    border: 10px solid red;
     width: 90vw;
   }
 
   .about-divs {
+    border: 10px solid red;
     border-bottom: 1px solid rgb(173, 173, 173);
     height: auto;
     width: 90vw;
@@ -77,6 +79,7 @@
   }
 
   .about-pp {
+    border: 10px solid red;
     width: 40vw;
     margin: 20px auto;
   }

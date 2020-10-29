@@ -1,59 +1,45 @@
-.nav-create-manage {
-  height: 7vh;
+#nav-create-manage {
+  /* border: 5px solid red;   */
+  height: 3vh;
   background: linear-gradient(#427A59, #035F87);
   color: white;
   text-align: center;
   display: flex;
   justify-content: center;
-  z-index: 100;
+  z-index: 150;
   -moz-box-shadow: 0px 0px 5px 0px #000;
   -webkit-box-shadow: 0px 0px 5px 0px #000;
   left: 0px;
   right: 0px;
 }
-
 
 .create-manage-text {
   color: white;
   text-align: center;
-  /* margin: 0 auto; */
+  font-weight: bold;
+  margin: 10px 0 10px 0;
   margin-bottom: 8px;
 }
 
 
-.nav-bar {
+#nav-bar {
+  border: 5px solid blue;
+  top: 0;
   height: 60px;
-  background-color: white;
-  color: black;
-  background: white;
   display: flex;
-  /* justify-content: flex-end; */
-  justify-content: space-around;
-  z-index: 100;
-  -moz-box-shadow: 0px 0px 5px 0px #000;
-  -webkit-box-shadow: 0px 0px 5px 0px #000;
+  background-color: white;
+  justify-content: space-between;
+  overflow: hidden;
   box-shadow: 0px 0px 5px 0px #000;
   left: 0px;
   right: 0px;
+  z-index: 150;
+  -moz-box-shadow: 0px 0px 5px 0px #000;
+  -webkit-box-shadow: 0px 0px 5px 0px #000;
 }
 
-
-
-.nav-bar-in {
-  height: 7vh;
-  background-color: white;
-  color: black;
-  background: white;
-  display: flex;
-  /* justify-content: flex-end; */
-  justify-content: space-around;
-  align-items: center;
-  z-index: 100;
-  -moz-box-shadow: 0px 0px 5px 0px #000;
-  -webkit-box-shadow: 0px 0px 5px 0px #000;
-  box-shadow: 0px 0px 5px 0px #000;
-  left: 0px;
-  right: 0px;
+#navbar.fixed{
+  position: fixed;
 }
 
 .sticky {
@@ -62,13 +48,27 @@
   width: 100%;
 }
 
+.content {
+  padding: 10px;
+}
+
+.sticky + .content {
+padding-top: 60px;
+}
+
 .sticky-manage {
   position: fixed;
   top: 35px;
   width: 100%;
 }
 
+#nav-content {
+  /* border: 5px solid green; */
+  /* display: block; */
+}
+
 #nav-list {
+  border: 5px solid red;
   display: flex;
   padding: 0;
   align-items: center;
@@ -78,6 +78,7 @@
 
 
 .nav-link {
+  border: 5px solid green;
   padding: 0px 20px 0px 25px;
 }
 
@@ -121,6 +122,7 @@
   background-image: url("/images/home-image.jpg");
   background-size: cover;
   background-position: center;
+  position: relative;
   height: 170px;
   width: 100%;
   margin-top: -80px;
@@ -152,14 +154,14 @@ ul {
   list-style-type: none;
 }
 
-user agent stylesheet ul {
-  display: block;
-  list-style-type: disc;
-  margin-block-start: 1em;
-  margin-block-end: 1em;
-  margin-inline-start: 0px;
-  margin-inline-end: 0px;
-}
+/* user agent stylesheet ul { */
+  /* display: block; */
+  /* list-style-type: disc; */
+  /* margin-block-start: 1em; */
+  /* margin-block-end: 1em; */
+  /* margin-inline-start: 0px; */
+  /* margin-inline-end: 0px; */
+/* } */
 
 @media only screen and (min-width: 280px) and (max-width: 319px) {
   .home-logo {

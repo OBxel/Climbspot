@@ -12,11 +12,6 @@ ul {
   list-style-type: none;
 }
 
-body {
-  padding: 50px;
-  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
-}
-
 @media only screen and (min-width: 280px) and (max-width: 319px) {
   body {
     font: 9px "Lucida Grande", Helvetica, Arial, sans-serif;
@@ -43,7 +38,7 @@ body {
 
 @media only screen and (min-width: 768px) and (max-width: 1023px) {}
 
-@media only screen and (min-width: 1024px) {}
+/* @media only screen and (min-width: 1024px) {} */
 
 /* @media only screen and (min-width: 449px) {
 
