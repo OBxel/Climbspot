@@ -151,7 +151,7 @@
 /* ------------------------------------------------------------- */
 
 
-@media only screen and (max-width: 766px) {
+@media only screen and (max-width: 1024px) {
         #result-page {
                 height: 100vh;
                 box-shadow: inset 0px -100px 200px black;
@@ -172,9 +172,8 @@
         }
 
         #map {
-                width: 100vw;
-                border-radius: 0;
-                box-shadow: none;
+                width: 90%;
+                border-radius: 12px 12px 12px 12px;
         }
 
         #down-arrow {
