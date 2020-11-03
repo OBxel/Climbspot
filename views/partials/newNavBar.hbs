@@ -8,7 +8,7 @@
                 <li><a class="nav-link" href="/about">About</a></li>
                 <li><a class="nav-link" href="/blog">Blog</a></li>
             </ul>
-            <ul class="nav-list">
+            <ul id="nav-log">
                 <li><a class="nav-link" href="/userEdit">{{user.username}}</a></li>
 
                 <li><a class="nav-link" href="/auth/logout">Log out</a></li>
@@ -20,10 +20,12 @@
             </a>
         </div> --}}
         <div id="nav-create-manage">
-            <div id="nav-link"><a href="/spots/create" class="create-manage-text">Create spot</a> <span
-                    class="create-manage-text">|</span> <a href="/spots/manage" class="create-manage-text">Manage
-                    spot</a>
-            </div>
+            <ul id="nav-list">
+                <li><a href="/spots/create" class="create-manage-text">Create spot</a></li>
+                <span class="create-manage-text">|</span>
+                <li><a href="/spots/manage" class="create-manage-text">Manage
+                        spot</a></li>
+            </ul>
         </div>
     </div>
     {{else}}
@@ -42,6 +44,7 @@
     </div>
     {{/if}}
 </nav>
+
 {{#if isLoggedIn}}
 <div id="myLinks" class="mobile-menu">
     <div class="mobile-menu-item"><a href="/">Home</a></div>

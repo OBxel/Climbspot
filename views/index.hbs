@@ -24,9 +24,8 @@
                 {{/each}}
             </div>
 
-            <div class="selection-grid">
-
-                <h3 style="margin-top: 5px; color: lightgreen; font-size"> Check our random selection</h3>
+            <div class="selection-box">
+                <h3 class="Selection_title"> Check our random selection</h3>
                 <div id="random_Panel">
                     {{#each randomXY}}
                     <div id="random_Box_Post" class="txt-black brd-rds-medium element-shdw white-grdnt">
@@ -38,10 +37,7 @@
                                 <div id="random_Box_Speech">{{this.description}}</div>
                             </div>
                             <div id="random_Box_3">
-                                <ul id="random_Box_Info" class="text-info">
-                                    <li>Lat : {{this.latitude}}</li>
-                                    <li>Long : {{this.longitude}}</li>
-                                </ul>
+                                <p id="random_Box_Info">Lat : {{this.latitude}} <br> Long : {{this.longitude}}</p>
                             </div>
                         </div>
                         <div id="random_Box_Image" style="background-image: url({{this.image}})"></div>

@@ -99,6 +99,48 @@
         }
 
         #blog-credit {
+                @media only screen and (max-width: 766px) {
+                        #blog-page {
+                                margin: 0;
+                                padding: 0;
+                        }
+
+                        #blog-post {
+                                margin: 20px auto;
+                                width: 95vw;
+                                height: 100%;
+                                display: flex;
+                                flex-direction: column-reverse;
+                                align-items: center;
+                        }
+
+                        #blog-article {
+                                width: 90%;
+                                margin: 0 0 10px 0;
+                        }
+
+                        #post-title {
+                                width: 100%;
+                        }
+
+                        #article-speech {
+                                height: 100%;
+                                width: 100%;
+                        }
+
+                        #post-image-div {
+                                border-radius: 9px 9px 0 0;
+                                width: 100%;
+                                height: 27vh;
+                        }
+
+                        #blog-credit {
+                                /* border: 1px solid red; */
+                                width: 90%;
+                                text-align: center;
+                                margin: auto;
+                        }
+                }
                 /* border: 1px solid red; */
                 width: 90%;
                 text-align: center;
