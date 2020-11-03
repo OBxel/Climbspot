@@ -4,45 +4,41 @@
         <div id="nav-bar">
 
             <ul id="nav-list">
-                <li><a class="nav-item" href="/">Home</a></li>
-                <li><a class="nav-item" href="/about">About</a></li>
-                <li><a class="nav-item" href="/blog">Blog</a></li>
+                <li><a class="nav-link" href="/">Home</a></li>
+                <li><a class="nav-link" href="/about">About</a></li>
+                <li><a class="nav-link" href="/blog">Blog</a></li>
             </ul>
-            <ul class="sign-up-in">
-                <li><a href="/userEdit">{{user.username}}</a></li>
+            <ul class="nav-list">
+                <li><a class="nav-link" href="/userEdit">{{user.username}}</a></li>
 
                 <li><a class="nav-link" href="/auth/logout">Log out</a></li>
             </ul>
         </div>
-        <div>
+        {{!-- <div>
             <a href="javascript:void(0);" class="mobile-icon" onclick="myFunction()">
                 <img src="/images/mobile-menu-icon.png" style="background-color: rgba(201, 76, 76, 0);">
             </a>
-        </div>
+        </div> --}}
         <div id="nav-create-manage">
-            <div id="nav-list"><a href="/spots/create" class="create-manage-text">Create spot</a> <span
+            <div id="nav-link"><a href="/spots/create" class="create-manage-text">Create spot</a> <span
                     class="create-manage-text">|</span> <a href="/spots/manage" class="create-manage-text">Manage
                     spot</a>
             </div>
         </div>
     </div>
     {{else}}
-    <div id="nav-bar">
-        <ul id="nav-list">
-            <li><a class="nav-item" href="/">Home</a></li>
-            <li><a class="nav-item" href="/about">About</a></li>
-            <li><a class="nav-item" href="/blog">Blog</a></li>
-        </ul>
-        <ul class="sign-up-in">
-            <li><a class="nav-link" href="/auth/signin">Sign in</a></li>
-            <li><a class="nav-link" href="/auth/signup">Sign up</a></li>
-        </ul>
-    </div>
-    <div>
-        <a href="javascript:void(0);" class="mobile-icon" onclick="myFunction()">
-            <img src="../images/mobile-menu-icon.png" style="background-color: rgba(201, 76, 76, 0);" alt="">
-        </a>
-
+    <div id="nav-content">
+        <div id="nav-bar">
+            <ul id="nav-list">
+                <li><a class="nav-link" href="/">Home</a></li>
+                <li><a class="nav-link" href="/about">About</a></li>
+                <li><a class="nav-link" href="/blog">Blog</a></li>
+            </ul>
+            <ul id="nav-log">
+                <li><a class="nav-link" href="/auth/signin">Sign in</a></li>
+                <li><a class="nav-link" href="/auth/signup">Sign up</a></li>
+            </ul>
+        </div>
     </div>
     {{/if}}
 </nav>

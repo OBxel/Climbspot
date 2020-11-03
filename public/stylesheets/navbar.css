@@ -23,12 +23,12 @@
 
 
 #nav-bar {
-  border: 5px solid blue;
+  /* border: 5px solid blue; */
   top: 0;
   height: 60px;
   display: flex;
-  background-color: white;
-  justify-content: space-between;
+  background: linear-gradient(#427A59, #035F87);
+  justify-content: flex-end;
   overflow: hidden;
   box-shadow: 0px 0px 5px 0px #000;
   left: 0px;
@@ -36,10 +36,6 @@
   z-index: 150;
   -moz-box-shadow: 0px 0px 5px 0px #000;
   -webkit-box-shadow: 0px 0px 5px 0px #000;
-}
-
-#navbar.fixed{
-  position: fixed;
 }
 
 .sticky {
@@ -68,20 +64,31 @@ padding-top: 60px;
 }
 
 #nav-list {
-  border: 5px solid red;
+  /* border: 5px solid red; */
   display: flex;
   padding: 0;
-  align-items: center;
+  align-items: center; 
   width: 40%;
   justify-content: space-between;
+  margin: 0 0 0 25px;
 }
 
+#nav-log{
+  /* border: 5px solid red; */
+  display: flex;
+  justify-content: flex-end;
+  padding: 0;
+  margin: 0 25px 0 0;
+  align-items: center;
+  width: 30%;
+}
 
 .nav-link {
-  border: 5px solid green;
+  /* border: 5px solid green; */
   padding: 0px 20px 0px 25px;
+  font-size: 17px;
+  color: white;
 }
-
 
 .menu-header {
   background: white;
@@ -107,7 +114,6 @@ padding-top: 60px;
   /* width: 30%; */
   border-right: 10px solid rgba(255, 255, 255, .7);
   padding: 12px 0px 12px 0px;
-
 }
 
 .main-menu {

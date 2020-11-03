@@ -29,9 +29,7 @@ document.addEventListener('DOMContentLoaded', function() {
     
   function fixedNav() {
     if (window.pageYOffset >= navTop) {
-      console.log("sticky");
     } else {
-      console.log("Not sticky");
     }
     if (window.pageYOffset >= navTop) {
       nav.classList.add("sticky");
