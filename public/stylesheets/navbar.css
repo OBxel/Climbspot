@@ -160,6 +160,9 @@ ul {
 
 /* START TEST PART */
 
+.topnav {
+  display: none;
+}
 
 /* END TEST PART */
 
@@ -173,8 +176,10 @@ ul {
   }
 
 .topnav {
+  display: inline-block;
   background-color: white;
   overflow: hidden;
+  width: 100%;
 }
 
 /* Style the links inside the navigation bar */
@@ -190,14 +195,14 @@ ul {
 
 /* Change the color of links on hover */
 .topnav a:hover {
-  background-color: #ddd;
+  background-color: white;
   color: black;
 }
 
 /* Add an active class to highlight the current page */
 .topnav a.active {
-  background: linear-gradient(#427a59, #035f87);
-  color: white;
+  background-color: white;
+  color: black;
 }
 
 /* Hide the link that should open and close the topnav on small screens */

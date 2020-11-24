@@ -270,4 +270,23 @@
     height: 30%;
 }
 
+#random_Box_1 {
+    padding: 5px;
+    margin: 10px;
+}
+
+#random_Box_2 {
+    /* border: 1px solid red; */
+    /* width: 80%;
+    align-items: center;
+    justify-content: center; */
+    padding : 5px;
+    margin: 10px;
+}
+
+#random_Box_3 {
+    margin: 10px;
+    padding: 5px;
+}
+
 }

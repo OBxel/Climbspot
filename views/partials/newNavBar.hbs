@@ -25,31 +25,10 @@
         </div>
     </div>
 
-    <div class="topnav" id="myTopnav">
-        <a href="/" class="active">Home</a>
-        <a href="/blog">Blog</a>
-        <a href="/about">About</a>
-        <a href="/spots/create">Create spot</a>
-        <a href="/spots/manage">Manage spot</a>
-        <a href="/userEdit">{{user.username}}</a>
-        <a href="/auth/logout">Log out</a>
-        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
-            <i class="fa fa-bars"></i>
-        </a>
-    </div>
 
     {{else}}
 
-    <div class="topnav" id="myTopnav">
-        <a href="/" class="active">Home</a>
-        <a href="/blog">Blog</a>
-        <a href="/about">About</a>
-        <a href="/auth/signin">Sign in</a>
-        <a href="/auth/signup">Sign up</a>
-        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
-            <i class="fa fa-bars"></i>
-        </a>
-    </div>
+
 
     <div id="nav-content">
         <div id="nav-bar">
@@ -66,3 +45,29 @@
     </div>
     {{/if}}
 </nav>
+
+{{#if isLoggedIn}}
+<div class="topnav" id="myTopnav">
+    <a href="/" class="active">Home</a>
+    <a href="/blog">Blog</a>
+    <a href="/about">About</a>
+    <a href="/spots/create">Create spot</a>
+    <a href="/spots/manage">Manage spot</a>
+    <a href="/userEdit">{{user.username}}</a>
+    <a href="/auth/logout">Log out</a>
+    <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+        <i class="fa fa-bars"></i>
+    </a>
+</div>
+{{else}}
+<div class="topnav" id="myTopnav">
+    <a href="/" class="active">Home</a>
+    <a href="/blog">Blog</a>
+    <a href="/about">About</a>
+    <a href="/auth/signin">Sign in</a>
+    <a href="/auth/signup">Sign up</a>
+    <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+        <i class="fa fa-bars"></i>
+    </a>
+</div>
+{{/if}}
