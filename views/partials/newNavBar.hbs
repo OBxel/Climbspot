@@ -5,8 +5,8 @@
 
             <ul id="nav-list">
                 <li><a class="nav-link" href="/">Home</a></li>
-                <li><a class="nav-link" href="/about">About</a></li>
                 <li><a class="nav-link" href="/blog">Blog</a></li>
+                <li><a class="nav-link" href="/about">About</a></li>
             </ul>
             <ul id="nav-log">
                 <li><a class="nav-link" href="/userEdit">{{user.username}}</a></li>
@@ -14,11 +14,7 @@
                 <li><a class="nav-link" href="/auth/logout">Log out</a></li>
             </ul>
         </div>
-        {{!-- <div>
-            <a href="javascript:void(0);" class="mobile-icon" onclick="myFunction()">
-                <img src="/images/mobile-menu-icon.png" style="background-color: rgba(201, 76, 76, 0);">
-            </a>
-        </div> --}}
+
         <div id="nav-create-manage">
             <ul id="nav-list">
                 <li><a href="/spots/create" class="create-manage-text">Create spot</a></li>
@@ -28,13 +24,39 @@
             </ul>
         </div>
     </div>
+
+    <div class="topnav" id="myTopnav">
+        <a href="/" class="active">Home</a>
+        <a href="/blog">Blog</a>
+        <a href="/about">About</a>
+        <a href="/spots/create">Create spot</a>
+        <a href="/spots/manage">Manage spot</a>
+        <a href="/userEdit">{{user.username}}</a>
+        <a href="/auth/logout">Log out</a>
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+            <i class="fa fa-bars"></i>
+        </a>
+    </div>
+
     {{else}}
+
+    <div class="topnav" id="myTopnav">
+        <a href="/" class="active">Home</a>
+        <a href="/blog">Blog</a>
+        <a href="/about">About</a>
+        <a href="/auth/signin">Sign in</a>
+        <a href="/auth/signup">Sign up</a>
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+            <i class="fa fa-bars"></i>
+        </a>
+    </div>
+
     <div id="nav-content">
         <div id="nav-bar">
             <ul id="nav-list">
                 <li><a class="nav-link" href="/">Home</a></li>
-                <li><a class="nav-link" href="/about">About</a></li>
                 <li><a class="nav-link" href="/blog">Blog</a></li>
+                <li><a class="nav-link" href="/about">About</a></li>
             </ul>
             <ul id="nav-log">
                 <li><a class="nav-link" href="/auth/signin">Sign in</a></li>
@@ -44,21 +66,3 @@
     </div>
     {{/if}}
 </nav>
-
-{{#if isLoggedIn}}
-<div id="myLinks" class="mobile-menu">
-    <div class="mobile-menu-item"><a href="/">Home</a></div>
-    <div class="mobile-menu-item"><a href="/about">About</a></div>
-    <div class="mobile-menu-item"><a href="/blog">Blog</a></div>
-    <div class="mobile-menu-item"><a href="userEdit">{{user.username}}</a></div>
-    <div class="mobile-menu-item"><a href="/auth/logout">Log out</a></div>
-</div>
-{{else}}
-<div id="myLinks" class="mobile-menu">
-    <div class="mobile-menu-item"><a href="/">Home</a></div>
-    <div class="mobile-menu-item"><a href="/about">About</a></div>
-    <div class="mobile-menu-item"><a href="/blog">Blog</a></div>
-    <div class="mobile-menu-item"><a href="/auth/signin">Sign in</a></div>
-    <div class="mobile-menu-item"><a href="/auth/signup">Sign up</a></div>
-</div>
-{{/if}}
