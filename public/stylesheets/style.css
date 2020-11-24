@@ -1,5 +1,3 @@
-/* *** see exemples at the bottom... *** */
-/*-------------------------------------------------------------*/
 
 /* IMPORTS */
 @import "./navbar.css";
@@ -127,7 +125,6 @@ a {
         border: none;
         outline: none;
         width: 17vw;
-        /* min-height: 37vh; */
         height: 32vh;
         box-shadow: inset 0px 1px 7px rgba(128, 128, 128, 0.5);
         padding: 10px;
@@ -254,10 +251,6 @@ a {
         filter: blur(85px) grayscale(55%) brightness(160%);
 }
 
-@media only screen and (min-width: 280px) and (max-width: 319px) {}
-
-@media only screen and (min-width: 320px) and (max-width: 359px) {}
-
 @media only screen and (min-width: 280px) and (max-width: 599px) {
         .frm-input-spot {
                 width: 33vw;
@@ -269,19 +262,9 @@ a {
         }
 }
 
-@media only screen and (min-width: 375px) and (max-width: 410px) {}
-
-@media only screen and (min-width: 411px) and (max-width: 413px) {}
-
-@media only screen and (min-width: 414px) and (max-width: 449px) {}
-
-@media only screen and (min-width: 450px) and (max-width: 599px) {}
-
 @media only screen and (min-width: 600px) {
         .txt-area {
                 width: 17vw;
-                /* height: 50vh; */
-                /* max-height: 235px; */
                 height: 235px;
         }
 
@@ -289,16 +272,3 @@ a {
                 width: 18vw;
         }
 }
-
-@media only screen and (min-width: 768px) and (max-width: 1023px) {}
-
-/* @media only screen and (min-width: 1024px) {
-        .txt-area {
-                width: 17vw;
-                height: 17vh;
-        }
-
-        .frm-input-spot {
-                width: 18vw;
-        }
-} */

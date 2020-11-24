@@ -6,7 +6,6 @@ document.addEventListener('DOMContentLoaded', function() {
 // window.addEventListener('scroll', fixedSNav);
   // Get the navbar
     const nav = document.querySelector('#nav-content'); 
-    // const sideNav = document.querySelector('#nav-create-manage');
   // Get the offset position of the navbar
     let navTop = nav.offsetTop;
     // let sideTop = sideNav.offsetTop;
@@ -14,19 +13,6 @@ document.addEventListener('DOMContentLoaded', function() {
   // Add the sticky class to the navbar when you reach its scroll position. 
   // Remove "sticky" when you leave the scroll position
 
-//     function fixedSNav() {
-//         if (window.pageYOffset >= sideTop) {
-//             console.log('side stick');
-//         } else {
-//             console.log('side not sitck');
-//         }
-//         if (window.pageYOffset >= sideTop) {
-//             sideNav.classList.add('sticky');
-//         } else {
-//             sideNav.classList.remove('sticky');
-//         }
-//    } 
-    
   function fixedNav() {
     if (window.pageYOffset >= navTop) {
     } else {

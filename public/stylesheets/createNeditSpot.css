@@ -1,5 +1,3 @@
-#formDiv {}
-
 #createSpotPage {
         height: 120vh;
 }
@@ -28,14 +26,6 @@
         width: 22vw;
 }
 
-/* @media only screen and (min-width: 280px) and (max-width: 319px) {
-        #edit-form {
-                width: 75vw;
-        }
-} */
-
-/* @media only screen and (min-width: 320px) and (max-width: 359px) {} */
-
 @media only screen and (min-width: 280px) and (max-width: 500px) {
         #edit-form {
                 width: 80vw;
@@ -43,9 +33,6 @@
 
         #all-inputs {
                 display: contents;
-                /* flex-direction: row; */
-                /* align-items: center; */
-                /* justify-content: center; */
         }
 
 
@@ -79,21 +66,8 @@
         }
 }
 
-/* @media only screen and (min-width: 411px) and (max-width: 413px) {
-        #edit-form {
-                width: 80vw;
-        }
-} */
-
-/* @media only screen and (min-width: 414px) and (max-width: 449px) {} */
-
-/* @media only screen and (min-width: 450px) and (max-width: 599px) {} */
-
 @media only screen and (min-width: 600px) and (max-width: 767px) {
 
-        /* #edit-form {
-                width: 80vw;
-        } */
         #edit-form {
                 width: 70vw;
         }

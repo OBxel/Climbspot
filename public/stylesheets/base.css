@@ -1,10 +1,5 @@
-/*@import "./navbar.css";*/
-/* @import "./Sign-in-up.css"; */
 @import "./result.css";
 @import "./spot-comment.css";
-/* @import "./form-hakim.css"; */
-/* @import "./teddy-navbar.css"; */
-/* @import "./teddy-about.css"; */
 
 @import url("https://fonts.googleapis.com/css?family=Roboto:100,300,400,500&display=swap");
 
@@ -23,40 +18,3 @@ ul {
     font: 12px "Lucida Grande", Helvetica, Arial, sans-serif;
   }
 }
-
-@media only screen and (min-width: 360px) and (max-width: 374px) {}
-
-@media only screen and (min-width: 375px) and (max-width: 410px) {}
-
-@media only screen and (min-width: 411px) and (max-width: 413px) {}
-
-@media only screen and (min-width: 414px) and (max-width: 449px) {}
-
-@media only screen and (min-width: 450px) and (max-width: 599px) {}
-
-@media only screen and (min-width: 600px) and (max-width: 767px) {}
-
-@media only screen and (min-width: 768px) and (max-width: 1023px) {}
-
-/* @media only screen and (min-width: 1024px) {} */
-
-/* @media only screen and (min-width: 449px) {
-
-  body {
-    font: 13px "Lucida Grande",
-      Helvetica,
-      Arial,
-      sans-serif;
-  }
-
-
-}
-
-@media only screen and (min-width: 1024px) {
-  body {
-    font: 35px "Lucida Grande",
-      Helvetica,
-      Arial,
-      sans-serif;
-  }
-} */

@@ -4,22 +4,17 @@
 
 #result-page-bgrnd {
        /* border: 5px solid orange; */
-       /* position: absolute; */
        width: 100vw;
        min-height: 100vh;
-       /* margin-bottom: -80px; */
 }
 
 #top-result-section {
         /* border: 3px solid red; */
-        border: 1px solid rgb(0, 0, 0, 0.5);
+        border: 1px solid (0, 0, 0, 0.5);
         border-radius: 12px 12px 0 0;
-        /* background: rgb(0, 0, 0); */
-        box-shadow: inset 0px -100px 300px rgb(0, 0, 0);
-        /* height: 60vh; */
+        box-shadow: inset 0px -100px 300px (0, 0, 0);
         width: 70%;
         margin: 20px auto 0;
-        /* padding: 20px; */
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
@@ -91,8 +86,6 @@
 #all-comments {
         /* border: 1px solid blue; */
         width: 80%;
-        /* height: 240px;
-        /* overflow: auto; */
 }
 
 #add-comment {
@@ -123,12 +116,6 @@
         height: 100%;
 }
 
-
-#comments-section {
-        /* border: 2px dotted red; */
-        /* width: 50%; */
-}
-
 #form-comment {
         /* border: 1px solid green; */
         margin: 10px;
@@ -136,15 +123,6 @@
         flex-direction: column;
         justify-content: center;
         align-items: center;
-}
-
-#comment-area {
-        /* width: 300px; */
-        /* height: 150px; */
-}
-
-#comment-btn {
-        /* margin: 5px auto; */
 }
 
 /* MOBBILE VERSION */

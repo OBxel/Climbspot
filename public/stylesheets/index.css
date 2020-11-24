@@ -145,7 +145,6 @@
     display: flex;
     justify-content: center;
     min-width: 100px;
-    /* position: relative; */
     width: 28%;
     display: inline-block;
     color: white;
@@ -277,9 +276,6 @@
 
 #random_Box_2 {
     /* border: 1px solid red; */
-    /* width: 80%;
-    align-items: center;
-    justify-content: center; */
     padding : 5px;
     margin: 10px;
 }
