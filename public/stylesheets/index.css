@@ -71,7 +71,7 @@
     /* border: 5px solid blue; */
     font-weight: bold;
     font-style: italic;
-    font-size: 17px;
+    font-size: 16px;
     text-decoration: underline;
     text-align: center;
     align-items: center;
@@ -113,7 +113,7 @@
 #random_Box_Info {
     /* border: 5px solid orange; */
     text-align: left;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: bold;
     margin: 0;
 }
