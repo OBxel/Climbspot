@@ -1,20 +1,20 @@
 <div id="signin-up-page" class="page-bkgrnd-white" style="background-image: url('{{randomSpot.image}}')">
-<header class="home-image">
-    <div><a href="/">
-            <h1 class="home-logo">ClimbSpot.</h1>
-        </a></div>
-</header>
-{{>newNavBar}}
+    <header class="home-image">
+        <div><a href="/">
+                <h1 class="home-logo">ClimbSpot.</h1>
+            </a></div>
+    </header>
+    {{>newNavBar}}
 
 
-    <section>
+    <div>
 
         {{#if error}}
         <p>{{error}}</p>
         {{/if}}
 
         <form id="sign-form" class="white-grdnt element-shdw brd-rds-medium" action="/auth/signup" method="POST">
-            <span class="font-big txt-green">Edit profile</span>
+            <div class="font-big txt-green">Edit profile</div>
 
 
 
@@ -36,5 +36,5 @@
             {{/if}}
             <button class="post-btn">Submit</button>
         </form>
-    </section>
+    </div>
 </div>

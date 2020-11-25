@@ -20,7 +20,7 @@ function initMapOneSpot() {
             var marker = new google.maps.Marker({
                 position: {
                     lat: spot.latitude,
-                    lng: spot.longitude
+                    lng: spot.longitude,
                 },
                 map: map
             });

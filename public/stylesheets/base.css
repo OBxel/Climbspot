@@ -7,13 +7,8 @@ ul {
   list-style-type: none;
 }
 
-@media only screen and (min-width: 280px) and (max-width: 319px) {
-  body {
-    font: 9px "Lucida Grande", Helvetica, Arial, sans-serif;
-  }
-}
 
-@media only screen and (min-width: 320px) and (max-width: 359px) {
+@media only screen and (max-width: 1024px) {
   body {
     font: 12px "Lucida Grande", Helvetica, Arial, sans-serif;
   }

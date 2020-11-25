@@ -9,6 +9,7 @@
 }
 
 .inputGroup {
+        /* border: 1px solid purple; */
         display: flex;
         flex-direction: row;
         align-items: center;
@@ -23,76 +24,29 @@
 }
 
 #address {
+        /* border : 1px solid pink; */
         width: 22vw;
 }
 
-@media only screen and (min-width: 280px) and (max-width: 500px) {
-        #edit-form {
-                width: 80vw;
-        }
-
-        #all-inputs {
-                display: contents;
-        }
-
-
-
-        #address {
-                width: 75vw;
-        }
-
-        #createSpotPage {
-                height: 130vh;
-        }
-
+@media only screen and (max-width: 1024px) {
+#createSpotPage {
+        width: 110vw
+} 
+ 
+#edit-form {
+        width: 90%;
 }
 
-
-@media only screen and (min-width: 501px) and (max-width: 599px) {
-        #edit-form {
-                width: 80vw;
-        }
-
-        #all-inputs {
-                display: contents;
-        }
-
-        #address {
-                width: 72vw;
-        }
-
-        #createSpotPage {
-                height: 130vh;
-        }
+#all-inputs {
+display: contents;
 }
 
-@media only screen and (min-width: 600px) and (max-width: 767px) {
-
-        #edit-form {
-                width: 70vw;
-        }
-
-        #address {
-                width: 41vw;
-        }
+#address {
+        width: 90%;
 }
 
-@media only screen and (min-width: 768px) and (max-width: 1023px) {
-        #edit-form {
-                width: 70vw;
-        }
-
-        #address {
-                width: 40vw;
-        }
+#createSpotPage {
+        height: 130vh;
 }
 
-@media only screen and (min-width: 1024px) {
-        #edit-form {
-                width: 70vw;
-        }
-
-        #address {
-                width: 38vw;
-        }
 }

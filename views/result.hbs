@@ -1,7 +1,8 @@
-<div id="showOnMap" data-latitude={{searchresultdb.latitude}} data-longitude={{searchresultdb.longitude}}>
-</div>
-
 <div id="result-page-bgrnd" class="page-bkgrnd-black" style="background-image: url('{{searchresultdb.image}}')">
+
+
+    <div id="showOnMap" data-latitude={{searchresultdb.latitude}} data-longitude={{searchresultdb.longitude}}>
+    </div>
 
     <header class="home-image">
         <div><a href="/">
@@ -12,21 +13,22 @@
 
 
 
+    <div id="top-result-section">
+        <div id="comment-box-res1">
+            <div id="speech" class="txt-white">
+                <h1 class="font-big">{{searchresultdb.name}}</h1>
+                <p class="font-small">{{searchresultdb.description}}</p>
+                <h5 id="geoloc" class="font-small element-shdw">lat: {{searchresultdb.latitude}} | lng:
+                    {{searchresultdb.longitude}}</h5>
 
-    <div id="top-result-section" class="">
-        <div id="speech" class="txt-white">
-            <h1 class="font-big">{{searchresultdb.name}}</h1>
-            <p class="font-small">{{searchresultdb.description}}</p>
-            <h5 id="geoloc" class="font-small element-shdw">lat: {{searchresultdb.latitude}} | lng:
-                {{searchresultdb.longitude}}</h5>
-
-            <div id="down-arrow">
-                <img src="../images/down-arrow-white.png" alt="down arrow"></img>
+                <div id="down-arrow">
+                    <img src="../images/down-arrow-white.png" alt="down arrow"></img>
+                </div>
             </div>
         </div>
-
-        <div id="map" class="brd-rds-medium element-shdw-strong" style=" border-radius: 12px; margin: 20px"></div>
-
+        <div id="comment-box-res2">
+            <div id="map" class="brd-rds-medium element-shdw-strong myMap"></div>
+        </div>
     </div>
 
 
@@ -57,8 +59,6 @@
 
             <form id="form-comment" autocomplete="off" method="POST"
                 action="/result/add-comment/{{searchresultdb._id}}">
-                <!-- <h2 class="txt-green font-medium">Add a comment</h2> -->
-
 
                 <textarea id="comment-area" class="txt-area txt-black font-small" type="text" name="content"
                     placeholder="write your comment just right here" required="true" value="some comment"></textarea>

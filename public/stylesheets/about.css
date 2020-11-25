@@ -56,6 +56,10 @@
 }
 
 @media only screen and (max-width: 1024px) {
+  #about-page-bgrnd {
+    width: 110vw;
+  }
+  
   #about-page {
     padding: 0;
     margin: 0;

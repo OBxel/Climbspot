@@ -16,8 +16,8 @@
 /*-------------------------------------------------------------*/
 /* PRIMARY CLASSES */
 body {
-        padding: 0px;
-        margin: 0px;
+        padding: 0;
+        margin: 0;
         font-family: "Montserrat Alternates", sans-serif;
         text-align: center;
 }
@@ -83,6 +83,7 @@ a {
 /* FORM CLASSES */
 
 .form-group {
+        /* border: 1px solid green; */
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -91,10 +92,14 @@ a {
 }
 
 .one-form-labelNinput {
+        /* border: 1px solid red; */
+
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
+
+        width: 100%;
 }
 
 .frm-input-spot {
@@ -122,10 +127,11 @@ a {
 }
 
 .txt-area {
+        /* border: 1px solid blue; */
         border: none;
         outline: none;
-        width: 17vw;
-        height: 32vh;
+        width: 85%;
+        height: 25vh;
         box-shadow: inset 0px 1px 7px rgba(128, 128, 128, 0.5);
         padding: 10px;
         margin: 10px;
@@ -251,24 +257,15 @@ a {
         filter: blur(85px) grayscale(55%) brightness(160%);
 }
 
-@media only screen and (min-width: 280px) and (max-width: 599px) {
-        .frm-input-spot {
-                width: 33vw;
-        }
-
+@media only screen and (max-width: 1024px) {
         .txt-area {
-                width: 71vw;
-                height: 6vh;
-        }
-}
-
-@media only screen and (min-width: 600px) {
-        .txt-area {
-                width: 17vw;
-                height: 235px;
+        /* border: 1px solid Red; */
+        width: 87%;
+        height: 15vh;
         }
 
         .frm-input-spot {
-                width: 18vw;
+        /* border: 1px solid blue; */
+        width: 80%;
         }
 }

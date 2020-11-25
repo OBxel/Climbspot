@@ -3,24 +3,40 @@
 
 
 #result-page-bgrnd {
-       /* border: 5px solid orange; */
-       width: 100vw;
-       min-height: 100vh;
+       /* border: 1px solid orange; */
+       height: 110vh;
 }
 
 #top-result-section {
         /* border: 3px solid red; */
         border: 1px solid (0, 0, 0, 0.5);
-        border-radius: 12px 12px 0 0;
+
+        height: 45%;
+        width: 65%;
+        margin: 70px auto 0 auto;
+        padding: 0px;
+
+        border-radius: 12px 12px 12px 12px;
         box-shadow: inset 0px -100px 300px (0, 0, 0);
-        width: 70%;
-        margin: 20px auto 0;
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
+
         display: flex;
-        justify-content: left;
-        align-items: flex-end;
+        justify-content: center;
+        align-items: center;
+
+        opacity: 100%;
+}
+
+#comment-box-res1 {
+/* border: 1px solid cyan; */
+
+width: 40%
+}
+
+#comment-box-res2 {
+        /* border: 1px solid darkblue; */
+        
+        width: 60%;
+        overflow: hidden;
 }
 
 #speech {
@@ -29,7 +45,6 @@
         margin: 20px;
         text-align: left;
         text-shadow: 0px 0px 8px black;
-        /* margin: 0 auto; */
 }
 
 #speech>p {
@@ -39,10 +54,12 @@
 
 #geoloc {
         border: 2px solid white;
+        
         border-radius: 30px;
         padding: 0 5px;
         width: 270px;
         height: 25px;
+        
         display: flex;
         justify-content: center;
         align-items: center;
@@ -50,22 +67,23 @@
 
 #bottom-result-section {
         /* border: 3px solid cyan; */
-        border-radius: 0 0 12px 12px;
-        width: 70%;
+        border-radius: 12px 12px 12px 12px;
+        width: 65%;
         margin: 0 auto;
+
 }
 
 #comments-section {
-        /* border: 1px solid yellow; */
-        /* width: 50%; */
+        /* border: 5px solid yellow; */
+
         display: flex;
-        flex-direction: row;
         align-items: center;
         justify-content: space-evenly;
 }
 
 #comments-n-count {
         /* border: 1px solid red; */
+        
         width: 50%;
         display: flex;
         flex-direction: column;
@@ -75,17 +93,17 @@
 
 #comment-info {
         /* border: 1px solid green; */
+        
         display: flex;
         flex-direction: column;
 }
 
-#comment-counter {
-        /* margin: auto; */
-}
-
 #all-comments {
         /* border: 1px solid blue; */
+        
         width: 80%;
+        overflow: hidden;
+        overflow-y: auto;
 }
 
 #add-comment {
@@ -118,6 +136,7 @@
 
 #form-comment {
         /* border: 1px solid green; */
+        
         margin: 10px;
         display: flex;
         flex-direction: column;
