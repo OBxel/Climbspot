@@ -11,7 +11,8 @@ mongoose
     useUnifiedTopology: true,
     useFindAndModify: false,
   })
-  .then((x) => {
+    .then((x) => {
+        app.listen(5000);
     console.log(
       "\x1b[1m\x1b[36m%s\x1b[0m",
       `Connection to ${x.connection.name} established.`
