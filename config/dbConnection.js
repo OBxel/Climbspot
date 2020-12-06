@@ -1,11 +1,13 @@
 const mongoose = require("mongoose");
 
-if (!process.env.MONGODB_URI) {
-  throw "Cannot read MONGODB_URI, the uri seems to be undefined, have you set the environment variables ?";
+mongodb_uri = "mongodb+srv://test:<password>@cluster0.orwz7.mongodb.net/test"
+
+if (process.env.MONGODB_URI) {
+  mongodb_uri = process.env.MONGODB_URI;
 }
 
 mongoose
-  .connect(process.env.MONGODB_URI, {
+  .connect(mongodb_uri, {
     useCreateIndex: true,
     useNewUrlParser: true,
     useUnifiedTopology: true,
