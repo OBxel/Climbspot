@@ -29,5 +29,20 @@
   "devDependencies": {
     "jest": "^24.8.0",
     "validator": "^13.1.1"
-  }
+  },
+  "main": "app.js",
+  "bin": {
+    "climbspot": "seeds.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OBxel/Climbspot.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/OBxel/Climbspot/issues"
+  },
+  "homepage": "https://github.com/OBxel/Climbspot#readme",
+  "description": ""
 }
