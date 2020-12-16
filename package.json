@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "start": "node --trace-warnings --trace-deprecation ./bin/www",
+    "start": "node ./bin/www",
     "dev": "NODE_ENV=dev nodemon --trace-warnings --trace-deprecation ./bin/www -e js,hbs"
   },
   "dependencies": {
