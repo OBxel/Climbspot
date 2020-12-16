@@ -49,18 +49,18 @@ function checklogStatus(req, res, next) {
 
 app.use(checklogStatus);
 
-// connect to database
-mongoose
-  .connect(process.env.MONGODB_URI, {
-    useNewUrlParser: true,
-    useCreateIndex: true,
-    useUnifiedTopology: true,
-    useFindAndModify: false,
-  })
-  .then((self) => {})
-  .catch((err) => {
-    console.log(err);
-  });
+// // connect to database
+// mongoose
+//   .connect(process.env.MONGODB_URI, {
+//     useNewUrlParser: true,
+//     useCreateIndex: true,
+//     useUnifiedTopology: true,
+//     useFindAndModify: false,
+//   })
+//   .then((self) => {})
+//   .catch((err) => {
+//     console.log(err);
+//   });
 
 //Routes configuration
 app.use(require("./routes"));
