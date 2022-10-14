@@ -141,7 +141,7 @@
     /* border: 5px solid red; */
 
     height: 100%;
-    
+    width: 100%;
     background-image: url("../images/index-background2.jpg");
     background-size: cover;
     background-repeat: no-repeat;
@@ -243,9 +243,10 @@
 }
 
 @media only screen and (max-width: 1024px) {
-.index-body {
+/* .index-body {
+    border: 2px solid red;
 width: 110vw;
-}
+} */
 .search-box {
     /* border: 1px solid red; */
     width: 80%;
