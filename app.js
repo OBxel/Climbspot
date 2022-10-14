@@ -16,7 +16,7 @@ const app = express();
 // view engine setup
 app.set("view engine", "hbs");
 app.set("views", path.join(__dirname, "views"));
-mongoose.set('useFindAndModify', false);
+
 hbs.registerPartials(__dirname + "/views/partials");
 app.use(express.static(path.join(__dirname, "public")));
 app.use(
