@@ -13,7 +13,7 @@ mongoose
         // app.listen(5000);
     console.log(
       "\x1b[1m\x1b[36m%s\x1b[0m",
-      `Connection to ${x.connection.name} established.`
+      `Connection to ${x.connection.name} established on ${process.env.PORT}.`
     );
   })
   .catch((error) => {
