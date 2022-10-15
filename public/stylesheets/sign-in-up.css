@@ -1,7 +1,9 @@
 #signin-up-page {
     /* border: 2px solid blue; */
+    box-sizing: border-box;
+
     width: 100%;
-    min-height: 80vh;
+    min-height: 81vh;
     
     display: flex;
     align-items: center;

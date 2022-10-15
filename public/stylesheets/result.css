@@ -162,6 +162,8 @@
                 /* border: 1px solid red; */
 
                 flex-direction: column;
+                box-shadow: inset 0px 300px 100vw  rgb(0, 0, 0);
+
         }
 
         #comment-box-res1 {
@@ -171,7 +173,8 @@
         }
 
         #geoloc {
-                width: 90%;
+                width: 100%;
+                height: 100%;
         }
 
         #comment-box-res2 {

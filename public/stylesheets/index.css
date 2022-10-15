@@ -1,6 +1,7 @@
 .selection-box {
     /* border: 5px solid pink; */
-
+    box-sizing: border-box;
+    
     display: flex;
     flex-direction: column;
 
@@ -240,7 +241,16 @@
 }
 
 .list-result {
-    margin: 0px 0px 25px 0px;
+    /* border: 1px solid green; */
+
+    min-height: 0vh;
+    max-height: 10vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0px;
 }
 
 @media only screen and (max-width: 1024px) {
