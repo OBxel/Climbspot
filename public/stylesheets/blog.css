@@ -62,10 +62,6 @@
 }
 
 @media only screen and (max-width: 1024px) {
-        #blog-page-bgrnd {
-                width: 110vw;
-        }
-        
         #blog-page {
                 margin: 0;
                 padding: 0;

@@ -8,7 +8,7 @@
     padding: 0;
 
     height: 35vh;
-    width: 70%;
+    width: 90%;
     
     border-radius: 12px 12px 12px 12px;
     box-shadow: 1px 4px 11px gray;
@@ -130,11 +130,12 @@
 }
 
 #map {
+    /* border: 4px solid purple; */
+    margin: 0 auto;
     height: 400px;
-    width: 70%;
+    width: 90%;
     border-radius: 12px 12px 12px 12px;
     box-shadow: 1px 6px 11px gray;
-    margin: 0 auto;
 }
 
 .index-body {
@@ -243,10 +244,6 @@
 }
 
 @media only screen and (max-width: 1024px) {
-/* .index-body {
-    border: 2px solid red;
-width: 110vw;
-} */
 .search-box {
     /* border: 1px solid red; */
     width: 80%;

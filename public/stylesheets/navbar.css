@@ -17,10 +17,13 @@
   margin-bottom: 8px;
 }
 
+#nav-content {
+  /* border: 5px solid red; */
+  z-index: 9999;
+}
 
 #nav-bar {
   /* border: 5px solid blue; */
-  top: 0;
   height: 60px;
   display: flex;
   background-color: white;

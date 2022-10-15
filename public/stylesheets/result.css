@@ -1,41 +1,41 @@
 /* DESKTOP VERSION */
 /* ---------------------------------------------------------------- */
 
+#result-page-bgrnd{
+        /* border: 1px solid green; */
+        box-sizing: border-box;
 
-#result-page-bgrnd {
-       /* border: 1px solid orange; */
-       width: 100%;
-       min-height: 110vh;
+        padding: 50px;
 }
 
 #top-result-section {
-        /* border: 3px solid red; */
-        border: 1px solid (0, 0, 0, 0.5);
+        /* border: 1px solid red; */
+        border: 1px solid black;
+        box-sizing: border-box;
 
-        height: 45%;
-        width: 65%;
-        margin: 100px auto 30px auto;
-        padding: 0px;
-
-        box-shadow: inset 0px -250px 250px rgb(0, 0, 0);
-        border-radius: 12px 12px 12px 12px;
-        
         display: flex;
-        justify-content: center;
         align-items: center;
+        justify-content: center;
 
-        opacity: 100%;
+        width: 100%;
+        margin: 30px auto;
+        padding: 30px;
+
+        box-shadow: inset 400px -100px 100vw  rgb(0, 0, 0);
+        border-radius: 12px 12px 12px 12px;
+
+        /* opacity: 100%; */
 }
 
 #comment-box-res1 {
         /* border: 1px solid cyan; */
-
+        box-sizing: border-box;
         width: 40%
 }
 
 #comment-box-res2 {
         /* border: 1px solid darkblue; */
-        
+        box-sizing: border-box;
         width: 60%;
         overflow: hidden;
 }
@@ -50,15 +50,14 @@
 
 #speech>p {
         /* border: 1px solid blue; */
-        width: 60%;
+        width: 80%;
 }
 
 #geoloc {
         border: 2px solid white;
         
         border-radius: 30px;
-        padding: 0 5px;
-        width: 60%;
+        width: 80%;
         height: 25px;
         
         display: flex;
@@ -67,13 +66,18 @@
 }
 
 #bottom-result-section {
-        /* border: 3px solid cyan; */
+        /* border: 1px solid blue; */
 
         border-radius: 12px 12px 12px 12px;
-        width: 65%;
-        margin: 0 auto;
+        width: 100%;
+        box-sizing: border-box;
 
         display: flex;
+        align-items: center;
+        justify-content: center;
+
+        margin: 30px auto;
+        padding: 30px;
 }
 
 #comments-section {
@@ -154,10 +158,6 @@
 
 
 @media only screen and (max-width: 1024px) {
-        #result-page-bgrnd {
-                width: 110vw; 
-        }
-
         #top-result-section {
                 /* border: 1px solid red; */
 
@@ -177,10 +177,6 @@
         #comment-box-res2 {
                 /* border: 1px solid lightseagreen; */
 
-                width: 90%;
-        }
-
-        #map {
                 width: 90%;
         }
 
