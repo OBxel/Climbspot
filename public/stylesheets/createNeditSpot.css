@@ -46,7 +46,11 @@
 }
 
 @media only screen and (max-width: 1024px) { 
-#edit-form {
+#createSpotPage {
+        max-height: 80vh;
+        height: 130vh;
+}
+        #edit-form {
         width: 80%;
 }
 
@@ -57,9 +61,4 @@ display: contents;
 #address {
         width: 90%;
 }
-
-#createSpotPage {
-        height: 130vh;
-}
-
 }

@@ -141,6 +141,7 @@
 
 .index-body {
     /* border: 5px solid red; */
+    box-sizing: border-box;
 
     height: 100%;
     width: 100%;
@@ -220,28 +221,19 @@
 }
 
 .home-result {
-    text-decoration: underline;
-    text-align: center;
-    display: block;
-}
-
-.home-result {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    list-style: none;
-    display: inline;
+    /* border: 1px solid purple; */
     border: 2px solid #737373;
+    
     padding: 10px;
     margin: 10px;
     font-weight: bold;
-    text-decoration: none;
     border-radius: 8px;
     background-color: white;
 }
 
 .list-result {
     /* border: 1px solid green; */
+    box-sizing: border-box;
 
     min-height: 0vh;
     max-height: 10vh;
@@ -259,8 +251,22 @@
     width: 80%;
 }
 
+.list-result {
+    /* border: 1px solid green; */
+
+    min-height: 0vh;
+    max-height: 50vh;
+}
+
+.home-result {
+    padding: 5px;
+    margin: 5px;
+}
+
 .selection-box {
     /* border: 1px solid red; */
+    box-sizing: border-box;
+
     width: 90%;
     
     display: flex;

@@ -43,7 +43,7 @@ const spots = [{
     address: "Pont-de-barret",
     latitude: 44.607003,
     longitude: 5.012892,
-    image: "https://oblyk.org/storage/photos/crags/1300/mur-du-son-881.jpg",
+    image: "https://imgs.search.brave.com/nvDEu0aUotYF-gsY1LtVJGEGNCY0R6TMhhTm4J1XQmQ/rs:fit:759:225:1/g:ce/aHR0cHM6Ly90c2Uz/Lm1tLmJpbmcubmV0/L3RoP2lkPU9JUC4x/VVlzal9hOVFQNHcw/QVdLdU9SLXVBSGFF/byZwaWQ9QXBp",
     description: "Marche d'approche qui calme bien avec 30 minutes de raide montée. Mieux vaut prendre son temps et ne pas trop s'enflammer pour arriver en état de grimper sur le secteur. On y trouve un joli et original caillou très adhérent. Les voies sont bien équipées, on ne se fait pas trop peur et on peut se concentrer sur les difficultés. J'ai beaucoup aimé et ça m'a motivé pour aller acheter le topo en redescendant au village.",
     comments: [],
     category: "3a,7b"
@@ -54,7 +54,7 @@ const spots = [{
     address: "Soyans",
     latitude: 44.625489,
     longitude: 5.017309,
-    image: "https://oblyk.org/storage/photos/crags/200/la-borne-de-jeanne-5.jpg",
+    image: "https://imgs.search.brave.com/NbnWLGJ1K3R6dRQqd_LlXZUTxX1mzBDu-004x6vNMUg/rs:fit:706:225:1/g:ce/aHR0cHM6Ly90c2Ux/Lm1tLmJpbmcubmV0/L3RoP2lkPU9JUC5D/ejVjUVdaUHpTU1Jj/MUlCMUVCWUtBSGFF/LSZwaWQ9QXBp",
     description: "La borne de Jeanne est un site d'escalade de Voie de Calcaire, situé à Soyans dans le département Drôme, On y trouve 2 lignes allant de 6b à 7b",
     comments: [],
     category: "6b, 7b"
@@ -65,7 +65,7 @@ const spots = [{
     address: "Soyans",
     latitude: 44.627081,
     longitude: 5.029965,
-    image: "https://oblyk.org/storage/photos/crags/1300/le-petit-cirque-7.jpg",
+    image: "https://imgs.search.brave.com/AZ3K5v2AuRHfpz5Wb_X42vkBCFYVXivVCQfxaIzTBB4/rs:fit:632:225:1/g:ce/aHR0cHM6Ly90c2U0/Lm1tLmJpbmcubmV0/L3RoP2lkPU9JUC5s/R2NIRkZ6a2lWNVct/dUJ5TWxMVURBSGFG/aiZwaWQ9QXBp",
     description: "9 voies dans une minuscule baume au-dessus de la route Saoû -> Pont de Barret, 400 mètres après le Pont de Félines sur la droite. Nom des voies peints en rouge. Voies courtes et pêchues sur profil déversant.",
     comments: [],
     category: "5c, 7c"
@@ -153,7 +153,7 @@ const spots = [{
     address: "Donegal",
     latitude: 55.05,
     longitude: -8.45,
-    image: "https://uniqueascent.ie/uploadedfiles/articles/donegal-rock-climbing-2019/WAW-Wall-Owey.jpeg",
+    image: "https://imgs.search.brave.com/HmWdrunNopzTNnBGzIYreVDcWsqNjqMtWWaVSNro_dI/rs:fit:711:225:1/g:ce/aHR0cHM6Ly90c2Uz/Lm1tLmJpbmcubmV0/L3RoP2lkPU9JUC5J/ODVndllWWXoxU3ky/WGxTTkZkbWVnSGFF/OCZwaWQ9QXBp",
     description: "An Sho, another outstanding year on the coast, out on the uninhabited islands and in the hills of Donegal with Cruit and Owey Islands having a steady stream of climbing visitors from March to November. ",
     comments: [],
     category: "2b, 6c"
@@ -197,7 +197,7 @@ const articles = [{
     title: "South of Paris, in Fontainebleau",
     text: "No climber, no matter their discipline, should miss out on a chance to visit the Magic Forest. It’s a pilgrimage, a trainer, a pursuit for anyone devoted to the art of climbing. You’ll be taunted, enticed, frustrated, illuminated, and—no kidding—you’ll become a better climber for it. Whether it’s the movement, the aesthetics, or the pure joy of warming up for hours or realizing a finicky project after days with just the smallest twitch of the hip, Font will make you a better climber and give you a new appreciation for the subtleties, the try-hard, and the beauty of bouldering.",
     author: "Hakim BF, our main man",
-    image: "https://www.climbing.com/.image/ar_16:9%2Cc_fill%2Ccs_srgb%2Cfl_progressive%2Cg_faces:center%2Cq_auto:good%2Cw_620/MTM4NDMzMjIyMDI2NTM2Mjg2/img_0216jpg.jpg"
+    image: "https://imgs.search.brave.com/3NeyglnjsmJD1wEBfpGY78z8GlAedOajwNiEc6hSw3w/rs:fit:711:225:1/g:ce/aHR0cHM6Ly90c2U0/Lm1tLmJpbmcubmV0/L3RoP2lkPU9JUC5n/X0NBUGlfMC1rSUh5/dUJhX1VBLURBSGFF/OCZwaWQ9QXBp"
   },
 
   {
@@ -234,7 +234,6 @@ const articles = [{
 mongoose
   .connect(process.env.MONGODB_URI, {
     useNewUrlParser: true,
-    useCreateIndex: true,
     useUnifiedTopology: true
   })
   .then(self => {
@@ -250,7 +249,6 @@ mongoose
 mongoose
   .connect(process.env.MONGODB_URI, {
     useNewUrlParser: true,
-    useCreateIndex: true,
     useUnifiedTopology: true
   })
   .then(self => {

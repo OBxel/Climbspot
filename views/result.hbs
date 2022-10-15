@@ -52,13 +52,14 @@
 
             <form id="form-comment" autocomplete="off" method="POST"
                 action="/result/add-comment/{{searchresultdb._id}}">
-
+{{#if isLoggedIn}}
                 <textarea id="comment-area" class="txt-area txt-black font-small" type="text" name="content"
                     placeholder="write your comment just right here" required="true" value="some comment"></textarea>
 
 
                 <button id="comment-btn" class="post-btn">post your comment</button>
             </form>
+{{/if}}
         </section>
     </article>
 
