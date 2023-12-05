@@ -1,54 +1,45 @@
 {
   "name": "climbspot",
-  "version": "14.18.1",
-  "private": true,
+  "version": "1.0.0",
+  "description": "First project made in group to practice Node/Express with HBS",
+  "main": "app.js",
   "scripts": {
     "start": "node ./bin/www",
-    "build": "react-scripts build",
-    "heroku-postbuild": "npm start",
     "dev": "NODE_ENV=dev nodemon --trace-warnings --trace-deprecation --trace-uncaught ./bin/www -e js,hbs",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "engines": {
+    "node": "14.18.1"
+  },
+  "author": "Olivier",
+  "license": "ISC",
   "dependencies": {
     "bcrypt": "^5.0.0",
     "config": "^3.3.1",
     "connect-flash": "^0.1.1",
     "connect-mongo": "^3.2.0",
     "cookie-parser": "^1.4.5",
-    "count": "^0.1.8",
     "debug": "~2.6.9",
     "dotenv": "^8.2.0",
     "express": "~4.16.1",
     "express-session": "^1.17.1",
-    "gitignore": "^0.6.0",
     "handlebars": "^4.7.8",
     "hbs": "^4.1.1",
     "http-errors": "~1.6.3",
     "mongodb": "^3.6.2",
     "mongoose": "^6.6.5",
     "mongoose-unique-validator": "^3.1.0",
-    "morgan": "~1.9.1",
-    "nodemon": "^2.0.4",
-    "react-scripts": "^5.0.1"
+    "morgan": "~1.9.1"
   },
   "devDependencies": {
-    "jest": "^29.2.0",
-    "validator": "^13.1.1"
-  },
-  "main": "app.js",
-  "bin": {
-    "climbspot": "seeds.js"
+    "nodemon": "^2.0.4"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/OBxel/Climbspot.git"
   },
-  "author": "",
-  "license": "ISC",
   "bugs": {
     "url": "https://github.com/OBxel/Climbspot/issues"
   },
-  "homepage": "https://github.com/OBxel/Climbspot#readme",
-  "description": ""
+  "homepage": "https://github.com/OBxel/Climbspot#readme"
 }
