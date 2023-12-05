@@ -1,3 +1,7 @@
 [build]
-  command = "npm start"  # Mettez votre commande de construction ici
-  publish = "/home/xelraz/Ironhack/week6/Climbspot"          # Mettez le répertoire de publication de votre application
+  base = "/home/xelraz/Ironhack/week6/Climbspot"  # Répertoire de base pour la construction
+  command = "npm start"  # Commande pour construire votre projet (ajustez selon votre configuration)
+  publish = "/home/xelraz/Ironhack/week6/Climbspot/public"  # Répertoire de publication de votre projet (ajustez selon votre structure)
+
+[context.production.environment]
+  NODE_ENV = "production"
