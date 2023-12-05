@@ -1,3 +1,3 @@
 [build]
   command = "npm start"  # Mettez votre commande de construction ici
-  publish = "/home/xelraz/Ironhack/week6/Climbspot2"          # Mettez le répertoire de publication de votre application
+  publish = "/home/xelraz/Ironhack/week6/Climbspot"          # Mettez le répertoire de publication de votre application
