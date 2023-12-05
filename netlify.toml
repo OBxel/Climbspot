@@ -1,0 +1,3 @@
+[build]
+  command = "npm start"  # Mettez votre commande de construction ici
+  publish = "Climbspot"          # Mettez le répertoire de publication de votre application
