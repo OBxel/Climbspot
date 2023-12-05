@@ -231,32 +231,30 @@ const articles = [{
   }
 ];
 
-mongoose
-  .connect(process.env.MONGODB_URI, {
-    useNewUrlParser: true,
-    useUnifiedTopology: true
-  })
-  .then(self => {
-    console.log(`Connected to ${self.connection.name}`);
-    Article.create(articles)
-      .then(createdarticles => console.log(createdarticles))
-      .catch(err => console.log(err));
-  })
-  .catch(err => {
-    console.log(err);
-  });
+mongoose.set('strictQuery', false);
 
 mongoose
   .connect(process.env.MONGODB_URI, {
     useNewUrlParser: true,
     useUnifiedTopology: true
   })
-  .then(self => {
-    console.log(`Connected to ${self.connection.name}`);
+  .then(() => {
+    console.log(`Connected to MongoDB`);
+
+    // Create spots
     Spot.create(spots)
-      .then(createdSpots => console.log(createdSpots))
-      .catch(err => console.log(err));
+      .then(createdSpots => {
+        console.log("Spots created:", createdSpots);
+
+        // Create articles
+        return Article.create(articles);
+      })
+      .then(createdArticles => {
+        console.log("Articles created:", createdArticles);
+      })
+      .catch(err => console.error("Error creating articles:", err))
+      .finally(() => mongoose.connection.close()); // Close the connection after creating documents
   })
   .catch(err => {
-    console.log(err);
+    console.error("Error connecting to MongoDB:", err);
   });

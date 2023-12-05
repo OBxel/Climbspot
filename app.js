@@ -49,24 +49,11 @@ function checklogStatus(req, res, next) {
 
 app.use(checklogStatus);
 
-// // connect to database
-// mongoose
-//   .connect(process.env.MONGODB_URI, {
-//     useNewUrlParser: true,
-//     useCreateIndex: true,
-//     useUnifiedTopology: true,
-//     useFindAndModify: false,
-//   })
-//   .then((self) => {})
-//   .catch((err) => {
-//     console.log(err);
-//   });
-
 //Routes configuration
 app.use(require("./routes"));
 app.use("/", require("./routes/spots.api"));
 const indexRouter = require("./routes/index");
-app.use("/", require("./routes/index"));
+// app.use("/", require("./routes/index"));
 app.use("/auth", require("./routes/auth"));
 app.use("/", indexRouter);
 app.use("/", require("./routes/spots"));
@@ -77,9 +64,6 @@ app.use("/", require("./routes/userEdit"));
 
 app.locals.site_url = process.env.SITE_URL;
 // catch 404 and forward to error handler
-app.use(function (req, res, next) {
-  next(createError(404));
-});
 app.use(function (req, res, next) {
   next(createError(404));
 });
