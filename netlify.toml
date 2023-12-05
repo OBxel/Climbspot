@@ -5,7 +5,7 @@
 
 [context.production.environment]
   NODE_ENV = "production"
-  PORT = 3000
+  PORT = "3000"
   MONGODB_URI = "mongodb+srv://xelraz:o2802bxel@theclimbspot.lorijac.mongodb.net/theClimbspot"
   SITE_URL = "http://localhost:3000"
   CLOUDINARY_NAME = "dvszsomqb"
