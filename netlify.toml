@@ -5,3 +5,10 @@
 
 [context.production.environment]
   NODE_ENV = "production"
+  PORT = 3000
+  MONGODB_URI = "mongodb+srv://xelraz:o2802bxel@theclimbspot.lorijac.mongodb.net/theClimbspot"
+  SITE_URL = "http://localhost:3000"
+  CLOUDINARY_NAME = "dvszsomqb"
+  CLOUDINARY_APIKEY = 525225516374811
+  CLOUDINARY_SECRET = "7V1kAEtxSNyqD-CDnRgwGC9KIbE"
+  SESSION_SECRET = "totalsecretveryhiden"
