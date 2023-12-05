@@ -9,7 +9,8 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "engines": {
-    "node": "14.18.1"
+    "node": "14.18.1",
+    "npm" : "9.6.2"
   },
   "author": "Olivier",
   "license": "ISC",
