@@ -4,7 +4,7 @@
   "description": "First project made in group to practice Node/Express with HBS",
   "main": "app.js",
   "scripts": {
-    "start": "node --max-workers=1 ./bin/www",
+    "start": "node app.js",
     "dev": "NODE_ENV=dev nodemon --trace-warnings --trace-deprecation --trace-uncaught ./bin/www -e js,hbs",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
