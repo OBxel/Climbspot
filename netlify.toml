@@ -15,4 +15,4 @@
   SESSION_SECRET = "totalsecretveryhiden"
   
   [functions]
-  timeout = 300
+  timeout = { duration = 300 }

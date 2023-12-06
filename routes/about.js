@@ -3,20 +3,21 @@ const router = new express.Router();
 const Spot = require('../models/Spot')
 
 router.get("/about", (req, res) => {
-        Spot.find()
-                .then((spotDB) => {
-                        var n = spotDB.length;
-                        var randomSpot = spotDB[Math.floor(Math.random() * n)];
+    console.log("About route requested");
+    Spot.find()
+        .then((spotDB) => {
+            console.log("Spots retrieved from the database");
+            var n = spotDB.length;
+            var randomSpot = spotDB[Math.floor(Math.random() * n)];
 
-                        res.render("about", {
-                                randomSpot,
-                        });
-
-
-                })
-                .catch((err) => {
-                        console.log(err);
-                })
+            res.render("about", {
+                randomSpot,
+            });
+        })
+        .catch((err) => {
+            console.error(err);
+            res.status(500).send("Internal Server Error");
+        });
 });
 
 
