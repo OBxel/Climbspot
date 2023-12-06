@@ -3,6 +3,7 @@
   command = "npm start"
   publish = "public"
   functions = "netlify/functions"
+  cache = { paths = ["node_modules/**/*"] }
 
 [context.production.environment]
   NODE_ENV = "production"
