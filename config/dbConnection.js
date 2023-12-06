@@ -19,5 +19,5 @@ mongoose
     );
   })
   .catch((error) => {
-    console.log(`An error occured try to connect to the DB ${error}`);
+    console.log(`An error occurred try to connect to the DB ${error}`);
   });

@@ -1,7 +1,7 @@
 [build]
-  base = "."  # Répertoire de base pour la construction
-  command = "npm start"  # Commande pour construire votre projet (ajustez selon votre configuration)
-  publish = "public"  # Répertoire de publication de votre projet (ajustez selon votre structure)
+  base = "."
+  command = "npm start"
+  publish = "public"
   functions = "netlify/functions"
 
 [context.production.environment]
