@@ -1,11 +1,14 @@
 #nav-create-manage {
   /* border: 5px solid red;   */
+
+  -moz-box-shadow: 0px 0px 5px 0px #000;
+  -webkit-box-shadow: 0px 0px 5px 0px #000;
+  box-shadow: 0px 0px 5px 0px #000;
+
   height: 3vh;
-  background: linear-gradient(#427A59, #035F87);
+  background: linear-gradient(#427a59, #035f87);
   display: flex;
   justify-content: center;
-  -moz-box-shadow: 0px 0px 5px 0px #000;
-  -webkit-box-shadow: 0px 0px 5px 0px #000;   
 }
 
 .create-manage-text {
@@ -29,11 +32,11 @@
   background-color: white;
   justify-content: flex-end;
   overflow: hidden;
-  box-shadow: 0px 0px 5px 0px #000;
+  -webkit-box-shadow: 0px 0px 5px 0px #000;
   left: 0px;
   right: 0px;
   -moz-box-shadow: 0px 0px 5px 0px #000;
-  -webkit-box-shadow: 0px 0px 5px 0px #000;
+  box-shadow: 0px 0px 5px 0px #000;
 }
 
 .sticky {
@@ -47,7 +50,7 @@
 }
 
 .sticky + .content {
-padding-top: 60px;
+  padding-top: 60px;
 }
 
 .sticky-manage {
@@ -60,13 +63,13 @@ padding-top: 60px;
   /* border: 5px solid red; */
   display: flex;
   padding: 0;
-  align-items: center; 
+  align-items: center;
   width: 40%;
   justify-content: space-between;
   margin: 0 0 0 25px;
 }
 
-#nav-log{
+#nav-log {
   /* border: 5px solid red; */
   display: flex;
   justify-content: flex-end;
@@ -97,13 +100,12 @@ padding-top: 60px;
   justify-content: center;
 }
 
-
 .sign-up-in {
   padding: 0;
   text-decoration: none;
   display: flex;
   align-items: center;
-  border-right: 10px solid rgba(255, 255, 255, .7);
+  border-right: 10px solid rgba(255, 255, 255, 0.7);
   padding: 12px 0px 12px 0px;
 }
 
@@ -172,63 +174,63 @@ ul {
     display: none;
   }
 
-.topnav {
-  display: inline-block;
-  background-color: white;
-  overflow: hidden;
-  width: 100%;
-}
+  .topnav {
+    display: inline-block;
+    background-color: white;
+    overflow: hidden;
+    width: 100%;
+  }
 
-/* Style the links inside the navigation bar */
-.topnav a {
-  float: left;
-  display: block;
-  color: black;
-  text-align: center;
-  padding: 14px 16px;
-  text-decoration: none;
-  font-size: 17px;
-}
+  /* Style the links inside the navigation bar */
+  .topnav a {
+    float: left;
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+  }
 
-/* Change the color of links on hover */
-.topnav a:hover {
-  background-color: white;
-  color: black;
-}
+  /* Change the color of links on hover */
+  .topnav a:hover {
+    background-color: white;
+    color: black;
+  }
 
-/* Add an active class to highlight the current page */
-.topnav a.active {
-  background-color: white;
-  color: black;
-}
+  /* Add an active class to highlight the current page */
+  .topnav a.active {
+    background-color: white;
+    color: black;
+  }
 
-/* Hide the link that should open and close the topnav on small screens */
-.topnav .icon {
-  display: none;
-}
+  /* Hide the link that should open and close the topnav on small screens */
+  .topnav .icon {
+    display: none;
+  }
 
-.topnav a:not(:first-child) {
-  display: none;
-}
+  .topnav a:not(:first-child) {
+    display: none;
+  }
 
-.topnav a.icon {
-  float: right;
-  display: block;
-}
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
 
-.topnav.responsive {
-  position: relative;
-}
+  .topnav.responsive {
+    position: relative;
+  }
 
-.topnav.responsive a.icon {
-  position: absolute;
-  right: 0;
-  top: 0;
-}
+  .topnav.responsive a.icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
 
-.topnav.responsive a {
-  float: none;
-  display: block;
-  text-align: left;
-}
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
 }

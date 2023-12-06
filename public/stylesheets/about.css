@@ -2,8 +2,6 @@
   /* border: 1px solid orange; */
   box-sizing: border-box;
 
-
-
   width: 100%;
   min-height: 81vh;
 
@@ -23,7 +21,7 @@
 #about-intro {
   /* border: 1px solid dodgerblue; */
   width: 60vw;
-  margin:  40px auto;
+  margin: 40px auto;
   text-align: justify;
 }
 
@@ -33,7 +31,7 @@
 
 #about-layout {
   /* border: 1px solid red; */
-  display:flex;
+  display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
 }
@@ -78,7 +76,6 @@
   }
 
   #about-layout {
-
   }
 
   #about-intro {
@@ -99,5 +96,4 @@
     width: 40vw;
     margin: 20px auto;
   }
-
 }
