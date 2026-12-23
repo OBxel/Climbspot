@@ -1,6 +1,7 @@
 const express = require('express');
 const router = new express.Router();
 const Spot = require("../models/Spot");
+const requireAuth = require("../middlewares/requireAuth");
 
 router.get('/result/:id', (req, res, next) => {
     Spot.findById(req.params.id)
@@ -26,7 +27,7 @@ router.get('/result/add-comment/:id', (req, res, next) => {
 })
 
 
-router.post("/result/add-comment/:id", (req, res, next) => {
+router.post("/result/add-comment/:id", requireAuth, (req, res, next) => {
 
     const newComment = {
         username: req.session.currentUser._id,

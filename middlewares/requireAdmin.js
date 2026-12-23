@@ -1,9 +1,6 @@
-module.exports = function(roles) {
-  return function(req, res, next) {
-    if (roles.includes(req.session.currentUser.role)) {
-      next();
-    } else {
-      res.redirect("/");
-    }
-  };
+module.exports = function (req, res, next) {
+  const user = req.session.currentUser;
+  if (!user) return res.redirect("/auth/signin");
+  if (user.role !== "admin") return res.status(403).send("Accès refusé");
+  next();
 };

@@ -4,7 +4,7 @@ const Spot = require("../models/Spot");
 const requireAuth = require("../middlewares/requireAuth");
 const requireAdmin = require("../middlewares/requireAdmin");
 
-router.get("/spots/create", (req, res) => {
+router.get("/spots/create", requireAdmin, (req, res) => {
   Spot.find()
     .then((spotDB) => {
       var n = spotDB.length;
@@ -22,7 +22,7 @@ router.get("/spots/create", (req, res) => {
 
 });
 
-router.post("/spots/create", (req, res) => {
+router.post("/spots/create", requireAdmin, (req, res) => {
   Spot.create(req.body)
     .then(dbRes => {
       Spot.find({})
@@ -41,7 +41,7 @@ router.post("/spots/create", (req, res) => {
     });
 });
 
-router.get("/spots/manage", (req, res) => {
+router.get("/spots/manage", requireAdmin, (req, res) => {
   Spot.find()
     .then(dbRes => {
       var n = dbRes.length;
@@ -58,7 +58,7 @@ router.get("/spots/manage", (req, res) => {
 });
 
 // Delete
-router.get("/spots/delete/:id", (req, res) => {
+router.post("/spots/delete/:id", requireAdmin, (req, res) => {
   Spot.findByIdAndDelete(req.params.id)
     .then(dbResult => {
       res.redirect("/spots/manage");
@@ -69,7 +69,7 @@ router.get("/spots/delete/:id", (req, res) => {
 });
 
 //Edit
-router.get("/spots/edit/:id", (req, res) => {
+router.get("/spots/edit/:id", requireAdmin, (req, res) => {
   Spot.findById(req.params.id)
     .then(dbResult => {
       res.render("spots/editSpot.hbs", {
@@ -82,7 +82,7 @@ router.get("/spots/edit/:id", (req, res) => {
     });
 });
 
-router.post("/spots/edit/:id", (req, res) => {
+router.post("/spots/edit/:id", requireAdmin, (req, res) => {
   if (
     req.body.name === "" ||
     req.body.address === "" ||

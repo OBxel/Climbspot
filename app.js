@@ -63,6 +63,7 @@ app.use("/", require("./routes/blog"));
 app.use("/", require("./routes/userEdit"));
 
 app.locals.site_url = process.env.SITE_URL;
+app.locals.googleMapsKey = process.env.GOOGLE_MAPS_KEY;
 // catch 404 and forward to error handler
 app.use(function (req, res, next) {
   next(createError(404));

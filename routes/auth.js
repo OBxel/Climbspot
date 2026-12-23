@@ -63,8 +63,7 @@ router.post("/signup", (req, res) => {
   const {
     username,
     email,
-    password,
-    role
+    password
   } = req.body;
 
   User.findOne({
@@ -73,7 +72,7 @@ router.post("/signup", (req, res) => {
     .then((found) => {
       if (found) {
         console.log("Username already taken");
-        res.render("auth/signup", {
+        return res.render("auth/signup", {
           errorMessage: "Username already taken",
         })
       }
@@ -85,7 +84,7 @@ router.post("/signup", (req, res) => {
         .then((found) => {
           if (found) {
             console.log("Email already taken");
-            res.render("auth/signup", {
+            return res.render("auth/signup", {
               errorMessage: "Email already taken",
             })
           }
@@ -98,7 +97,6 @@ router.post("/signup", (req, res) => {
             username,
             email,
             password: hashPass,
-            role,
           };
 
           User.create(newUser)

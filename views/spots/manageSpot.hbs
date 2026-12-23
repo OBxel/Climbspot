@@ -10,7 +10,7 @@
             </div>
             <div>
                 <a href="/spots/edit/{{this._id}}" class="font-small txt-green">Edit</a> |
-                <a href="/spots/delete/{{this._id}}" class="font-small txt-green">Delete</a>
+                <form action="/spots/delete/{{this._id}}" method="POST" style="display:inline"><button class="font-small txt-green">Delete</button></form>
             </div>
         </div>
         {{/each}}
